@@ -459,6 +459,45 @@ Biến chứng thần kinh, tim mạch và hô hấp thường xuất hiện s�
 <!-- LĐ-74, LĐ-75, LĐ-76 -->
 TCM nặng diễn tiến theo trình tự 3 bước: tổn thương thần kinh trung ương, rối loạn thần kinh thực vật, rồi suy tim phổi với phù phổi hoặc xuất huyết phổi (Taiwan CDC & TPA, 2014). Giai đoạn rối loạn thần kinh thực vật và suy tim phổi có thể xuất hiện vài giờ đến 2 ngày sau khi khởi phát tổn thương thần kinh (Chang et al., 2019). 
 
+<!-- Kinh nghiệm lâm sàng của tác giả, đối chiếu với phân độ BYT 2024 -->
+??? info "Năm bước đánh giá nhanh độ nặng tay chân miệng tại giường bệnh"
+
+    Bác sĩ thường gặp khó khăn khi phân độ TCM vì trẻ quấy khóc, kích thích. Trong khi đó, đánh giá sinh hiệu, hô hấp, tuần hoàn, thần kinh cần trẻ yên tĩnh để có kết quả chính xác. Tác giả đề xuất thực hiện tuần tự theo các bước sau để thu được nhiều thông tin mà ít gây kích thích trẻ:
+
+    1. **Quan sát tri giác và vẻ ngoài.** Nhìn trẻ trước khi thăm khám hay làm trẻ khóc.
+        - Trẻ trông mệt, lừ đừ, kích thích, quấy khóc vô cớ hoặc khó ngủ: tối thiểu độ 2a.
+        - Trẻ ngủ gà: tối thiểu độ 2b nhóm 1.
+        - Trẻ rối loạn tri giác, chỉ đáp ứng với kích thích đau hoặc không đáp ứng (mức P hoặc U của thang AVPU, Glasgow < 10): tối thiểu độ 2b nhóm 2. Cần đánh giá ngay hô hấp và tuần hoàn để phát hiện độ 3 hoặc độ 4.
+        - Nhìn đôi mắt của trẻ (vẻ lừ đừ, hốt hoảng, kích thích, lát mắt, đảo mắt): tối thiểu độ 2b nhóm 2. 
+        - Quan sát dáng điệu của trẻ (ngồi không vững, đi loạng choạng): tối thiểu độ 2b nhóm 2. 
+
+    2. **Hỏi về sốt, nôn và giật mình.** Tại bước nay bạn vẫn chưa chạm vào trẻ. 
+        - Sốt ≥ 39°C, sốt trên 2 ngày hoặc nôn ói nhiều: độ 2a.
+        - Sốt cao ≥ 39°C không đáp ứng với thuốc hạ sốt ở trẻ đã có dấu hiệu độ 2b nhóm 1: độ 2b nhóm 2.
+        - Bệnh sử giật mình dưới 2 lần/30 phút và không ghi nhận lúc khám: độ 2a.
+        - Bệnh sử giật mình từ 2 lần/30 phút trở lên, hoặc giật mình ghi nhận lúc khám: độ 2b nhóm 1.
+
+    3. **Quan sát kiểu thở.** Tại bước nay bạn vẫn chưa chạm vào trẻ, hãy yêu cầu người chăm sóc kéo áo để quan sát, giữ cho trẻ không khóc.
+        - Thở nhanh, thở bụng, thở nông, rút lõm ngực, khò khè, thở rít thì hít vào hoặc SpO2 < 94%: độ 3. Mọi kiểu thở trông bất thường đều phải được xem là dấu hiệu độ 3 cho đến khi loại trừ được nguyên nhân khác.
+        - Cơn ngưng thở, nhịp thở không đều, thở nấc, tím tái hoặc SpO2 < 92%: độ 4.
+
+    4. **Đọc sinh hiệu trên monitor và đánh giá tuần hoàn.** Ngưỡng mạch áp dụng khi trẻ nằm yên và không sốt. Khi trẻ sốt trên 38°C, mạch được phép tăng thêm 10 lần/phút cho mỗi 1°C thân nhiệt tăng. Đối chiếu số trên monitor với mạch đếm đủ 1 phút và huyết áp đo bằng băng quấn đúng cỡ.
+        - Mạch > 130 lần/phút kèm bệnh sử giật mình: độ 2b nhóm 1.
+        - Mạch > 150 lần/phút: độ 2b nhóm 2.
+        - Mạch > 170 lần/phút: độ 3. Mạch chậm bất thường cũng là dấu hiệu rất nặng, cần đánh giá ngay huyết áp và tri giác.
+        - Huyết áp tâm thu tăng theo tuổi: độ 3. Ngưỡng là ≥ 100 mmHg ở trẻ dưới 12 tháng, ≥ 110 mmHg ở trẻ từ 12 đến dưới 24 tháng và ≥ 115 mmHg ở trẻ từ 24 tháng.
+        - Vã mồ hôi, chi lạnh, da nổi bông: độ 3.
+        - Sốc: độ 4. Sốc khi có 1 trong 3 tiêu chuẩn: mạch không bắt được và huyết áp không đo được; huyết áp tâm thu < 70 mmHg ở trẻ dưới 12 tháng hoặc < 80 mmHg ở trẻ trên 12 tháng; hiệu áp ≤ 25 mmHg.
+
+    5. **Khám thần kinh.** Tại bước này, bạn khám thần kinh trước và thực hiện các bước khám thường quy sau. Mọi dấu hiệu thần kinh khu trú hoặc tổn thương thân não đều xếp tối thiểu độ 2b nhóm 2: 
+        - Cho trẻ tự ngồi, đứng, đi: quan sát ngồi không vững, đi loạng choạng.
+        - Cho trể cầm vật nhỏ: phát hiện run chi, run thân.
+        - Quan sát rung giật nhãn cầu, lác mắt.
+        - Khám sức cơ phát hiện yếu liệt chi, tăng trương lực cơ.
+        - Nghe giọng nói, hỏi về sặc khi ăn uống.
+
+    **Độ 4** gồm sốc, phù phổi cấp, tím tái hoặc SpO2 < 92%, ngưng thở hoặc rối loạn nhịp thở. Nhu cầu đặt nội khí quản không phải là tiêu chuẩn phân độ, vì chỉ định đặt nội khí quản có thể đã đặt ra từ độ 3.
+
 ### Biến chứng thần kinh
 
 <!-- LĐ-77 -->
