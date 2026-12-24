@@ -2,18 +2,18 @@
 
 <!-- ## Tóm tắt
 
-Sốt thường được định nghĩa là nhiệt độ hậu môn ≥ 38,0°C và là một đáp ứng sinh lý có lợi, không gây tổn thương não (American College of Emergency Physicians Clinical Policies Subcommittee [ACEP], 2016; Pantell et al., 2021; Sullivan et al., 2011). Bài này tiếp cận trẻ sốt theo 5 bước, lấy hướng dẫn của NICE làm trục chính. **Bước 1** tìm dấu hiệu cần cấp cứu, gồm sốc và nhiễm khuẩn huyết, để xử trí ngay. **Bước 2** đánh giá trẻ có vẻ bệnh hay không từ cái nhìn ban đầu. **Bước 3** kết hợp bệnh sử, khám và sinh hiệu để phân độ nguy cơ xanh, vàng, đỏ. Độ cao của sốt, thời gian sốt hoặc đáp ứng với thuốc hạ sốt, nếu xét đơn thuần, không đủ để phân biệt bệnh nặng (National Institute for Health and Care Excellence [NICE], 2019). **Bước 4** làm xét nghiệm và xử trí ban đầu theo phân độ. Mọi trẻ sốt dưới 3 tháng đều cần xét nghiệm, dù trông khoẻ. Nhiễm trùng tiểu là nhiễm khuẩn nặng thường gặp nhất ở trẻ nhỏ sốt, nên trẻ sốt không rõ ổ cần được xét nghiệm nước tiểu, kể cả khi thuộc nhóm xanh (ACEP, 2016; NICE, 2019). **Bước 5** tìm nguyên nhân theo hội chứng lâm sàng (World Health Organization [WHO], 2013). Tại Việt Nam, sốt xuất huyết Dengue và tay chân miệng có những dấu hiệu nặng riêng không nằm trong bảng của NICE và cần được chủ động tìm (Bộ Y tế [BYT], 2023, 2024). Thuốc hạ sốt chỉ nhằm giúp trẻ dễ chịu, phải dùng đúng liều theo cân nặng và không phòng được co giật do sốt (Chiappini et al., 2017; NICE, 2019; Sullivan et al., 2011). -->
+Sốt thường được định nghĩa là nhiệt độ hậu môn ≥ 38,0°C và là một đáp ứng sinh lý có lợi, không gây tổn thương não (American College of Emergency Physicians Clinical Policies Subcommittee [ACEP], 2016; Pantell et al., 2021; Sullivan et al., 2011). Bài này tiếp cận trẻ sốt theo 5 bước, lấy hướng dẫn của NICE làm trục chính. **Bước 1** tìm dấu hiệu cần cấp cứu, gồm sốc và nhiễm trùng huyết, để xử trí ngay. **Bước 2** đánh giá trẻ có vẻ bệnh hay không từ cái nhìn ban đầu. **Bước 3** kết hợp bệnh sử, khám và sinh hiệu để phân độ nguy cơ xanh, vàng, đỏ. Độ cao của sốt, thời gian sốt hoặc đáp ứng với thuốc hạ sốt, nếu xét đơn thuần, không đủ để phân biệt bệnh nặng (National Institute for Health and Care Excellence [NICE], 2019). **Bước 4** làm xét nghiệm và xử trí ban đầu theo phân độ. Mọi trẻ sốt dưới 3 tháng đều cần xét nghiệm, dù trông khoẻ. Nhiễm trùng tiểu là nhiễm khuẩn nặng thường gặp nhất ở trẻ nhỏ sốt, nên trẻ sốt không rõ ổ cần được xét nghiệm nước tiểu, kể cả khi thuộc nhóm xanh (ACEP, 2016; NICE, 2019). **Bước 5** tìm nguyên nhân theo hội chứng lâm sàng (World Health Organization [WHO], 2013). Tại Việt Nam, sốt xuất huyết Dengue và tay chân miệng có những dấu hiệu nặng riêng không nằm trong bảng của NICE và cần được chủ động tìm (Bộ Y tế [BYT], 2023, 2024). Thuốc hạ sốt chỉ nhằm giúp trẻ dễ chịu, phải dùng đúng liều theo cân nặng và không phòng được co giật do sốt (Chiappini et al., 2017; NICE, 2019; Sullivan et al., 2011). -->
 
 ## Định nghĩa sốt và cách đo nhiệt độ
 
 ### Định nghĩa sốt
 
 <!-- LĐ-1 -->
-Sốt thường được định nghĩa là nhiệt độ hậu môn ≥ 38,0°C, đo tại cơ sở y tế hoặc do người chăm sóc đo tại nhà trong 24 giờ trước khi khám (ACEP, 2016; Ishimine, 2006; Pantell et al., 2021; Reddy & Bansal, 2017). Một số hướng dẫn không nêu ngưỡng cụ thể mà định nghĩa sốt là nhiệt độ cơ thể tăng vượt mức dao động bình thường trong ngày (NICE, 2019).
+Sốt thường được định nghĩa là nhiệt độ hậu môn ≥ 38,0°C, đo tại cơ sở y tế hoặc do người chăm sóc đo tại nhà trong 24 giờ trước khi khám (American College of Emergency Physicians Clinical Policies Subcommittee [ACEP], 2016; Ishimine, 2006; Pantell et al., 2021; Reddy & Bansal, 2017). Một số hướng dẫn không nêu ngưỡng cụ thể mà định nghĩa sốt là nhiệt độ cơ thể tăng vượt mức dao động bình thường trong ngày (National Institute for Health and Care Excellence [NICE], 2019).
 
-Nhiệt độ cơ thể bình thường không phải một con số cố định mà thay đổi theo tuổi, thời điểm trong ngày và mức hoạt động. Nhũ nhi và trẻ nhỏ có thân nhiệt cao hơn trẻ lớn và người lớn, chủ yếu do tốc độ chuyển hoá cao hơn và tỷ lệ diện tích da trên cân nặng lớn hơn (Antoon et al., 2015). Thân nhiệt dao động theo nhịp ngày đêm (*circadian rhythm*): thấp nhất vào sáng sớm, cao nhất vào đầu buổi tối, chênh lệch có thể tới 1°C (Antoon et al., 2015). 
+Nhiệt độ cơ thể bình thường không phải một con số cố định mà thay đổi theo tuổi, thời điểm trong ngày và mức hoạt động. Nhũ nhi và trẻ nhỏ có thân nhiệt cao hơn trẻ lớn và người lớn, chủ yếu do tốc độ chuyển hoá cao hơn và tỷ lệ diện tích da trên cân nặng lớn hơn (Antoon et al., 2015). Thân nhiệt dao động theo nhịp ngày đêm (*circadian rhythm*): thấp nhất vào sáng sớm, cao nhất vào đầu buổi tối, chênh lệch có thể tới 1°C (Antoon et al., 2015).
 
-Ngưỡng 38,0°C áp dụng cho nhiệt độ hậu môn, là vị trí đo chuẩn tham chiếu. Với các vị trí đo khác, hiện chưa có ngưỡng thống nhất. Dữ liệu ở trẻ khoẻ mạnh cho khoảng nhiệt độ bình thường, từ bách phân vị (BPV) 1 đến BPV 99, như sau:
+Ngưỡng định nghĩa sốt ≥ 38,0°C áp dụng cho nhiệt độ hậu môn, là vị trí đo được dùng làm chuẩn tham chiếu. Với các vị trí đo khác, hiện chưa có ngưỡng thống nhất. Dữ liệu ở trẻ khoẻ mạnh cho khoảng nhiệt độ bình thường, từ bách phân vị (BPV) 1 đến BPV 99, như sau:
 
 **Bảng 1.** Khoảng nhiệt độ bình thường ở trẻ khoẻ mạnh theo vị trí đo và tuổi
 
@@ -24,22 +24,22 @@ Ngưỡng 38,0°C áp dụng cho nhiệt độ hậu môn, là vị trí đo chu
 | Nách | 0–17 tuổi | Không báo cáo | 37,0°C (riêng 0–2 tháng: 37,5°C) | Oguz et al., 2018 |
 | Tai | 0–17 tuổi | Không báo cáo | 37,8°C (riêng 0–2 tháng: 37,85°C) | Oguz et al., 2018 |
 
-Dựa trên bách phân vị 99, Oguz et al. (2018) đề nghị xem là sốt khi nhiệt độ nách > 37,0°C hoặc nhiệt độ tai > 37,8°C; với trẻ 0–2 tháng, các mốc tương ứng là 37,5°C và 37,85°C. Khác biệt theo giới không có ý nghĩa lâm sàng (Dang et al., 2023).
+Dựa trên bách phân vị 99, Oguz et al. (2018) đề nghị xem là sốt khi nhiệt độ nách > 37,0°C hoặc nhiệt độ tai > 37,8°C; với trẻ 0–2 tháng, các mốc tương ứng là 37,5°C và 37,85°C.
 
-Với nhiệt độ đo ở trán (*forehead*), hiện chưa có ngưỡng xác định sốt. Nhiệt độ da trán chịu ảnh hưởng của nhiệt độ môi trường và mồ hôi, nên nhiệt kế động mạch thái dương phải hiệu chỉnh theo nhiệt độ môi trường và đo thêm ở da sau tai để bù trừ mồ hôi (Penning et al., 2011; Schuh et al., 2004). Các nghiên cứu về nhiệt kế động mạch thái dương chỉ đề xuất ngưỡng sàng lọc để dự đoán sốt theo nhiệt độ hậu môn, và các ngưỡng này không thống nhất:
+Với nhiệt độ đo ở trán (*forehead*), hiện chưa có ngưỡng xác định sốt. Nhiệt độ da trán chịu ảnh hưởng của nhiệt độ môi trường và mồ hôi, nên nhiệt kế động mạch thái dương phải hiệu chỉnh theo nhiệt độ môi trường và đo thêm ở da sau tai để bù trừ mồ hôi (Penning et al., 2011; Schuh et al., 2004). Các nghiên cứu về nhiệt kế động mạch thái dương chỉ đề xuất ngưỡng sàng lọc để dự đoán sốt theo nhiệt độ hậu môn và các ngưỡng này không thống nhất:
 
 - Ngưỡng 37,7°C phát hiện 90% trẻ có nhiệt độ hậu môn ≥ 38,0°C (Schuh et al., 2004), nhưng chỉ phát hiện 75% trong một nghiên cứu khác (Forrest et al., 2017).
 - Ngưỡng 37,2°C phát hiện 91% trẻ có nhiệt độ hậu môn ≥ 38,0°C nhưng độ đặc hiệu chỉ 53% (Siberry et al., 2002).
 
-Trên cùng một trẻ, nhiệt kế động mạch thái dương có thể lệch so với nhiệt độ hậu môn tới khoảng 1,2–1,5°C theo cả hai chiều, dù chênh lệch trung bình chỉ 0,13°C. Vì vậy, Mogensen et al. (2018) kết luận nhiệt kế động mạch thái dương không nên dùng để thay thế nhiệt kế hậu môn hay để sàng lọc sốt. NICE cũng không đưa đo trán vào các phương pháp khuyến cáo (NICE, 2019). 
+Trên cùng một trẻ, nhiệt kế động mạch thái dương có thể lệch so với nhiệt độ hậu môn tới khoảng 1,2–1,5°C theo cả hai chiều, dù chênh lệch trung bình chỉ 0,13°C. Vì vậy, Mogensen et al. (2018) kết luận nhiệt kế động mạch thái dương không nên dùng để thay thế nhiệt kế hậu môn hay để sàng lọc sốt. NICE cũng không đưa đo trán vào các phương pháp khuyến cáo (NICE, 2019).
 
 ### Sinh lý sốt và phân biệt với tăng thân nhiệt
 
 <!-- LĐ-3 -->
-Sốt là một đáp ứng sinh lý có lợi trong chống nhiễm trùng. Sốt làm chậm sự phát triển và nhân lên của vi khuẩn và virus, tăng sản xuất bạch cầu trung tính và tăng sinh tế bào lympho T (Sullivan et al., 2011). Khi sốt, thân nhiệt vẫn được điều hoà chặt chẽ và có giới hạn trên, hiếm khi đạt 41°C và không tăng ngoài tầm kiểm soát (C. Green et al., 2021). Trẻ sốt không có nguy cơ tổn thương não cao hơn trẻ không sốt (R. Green et al., 2013; Sullivan et al., 2011). Mức độ sốt không phải lúc nào cũng tương quan với mức độ nặng của bệnh (Sullivan et al., 2011).
+Sốt là một đáp ứng sinh lý có lợi trong chống nhiễm trùng. Sốt làm chậm sự phát triển và nhân lên của vi khuẩn và virus, tăng sản xuất bạch cầu trung tính và tăng sinh tế bào lympho T (Sullivan et al., 2011). Khi sốt, thân nhiệt vẫn được điều hoà chặt chẽ và có giới hạn trên, hiếm khi đạt 41°C và không tăng ngoài tầm kiểm soát (C. Green et al., 2021). Trẻ sốt *không* có nguy cơ tổn thương não cao hơn trẻ không sốt (R. Green et al., 2013; Sullivan et al., 2011). Mức độ sốt không phải lúc nào cũng tương quan với mức độ nặng của bệnh (Sullivan et al., 2011).
 
 <!-- LĐ-4 -->
-Ngược lại, tăng thân nhiệt (*hyperthermia*) là một tình trạng bệnh lý hiếm gặp, khác sốt về cơ chế. Trong sốt, chất gây sốt làm tăng điểm điều nhiệt (*set point*) của vùng dưới đồi. Trong tăng thân nhiệt, điểm điều nhiệt không đổi nhưng sinh nhiệt vượt quá khả năng thải nhiệt. Nguyên nhân gồm say nóng do môi trường, tăng thân nhiệt ác tính và rối loạn điều hoà thần kinh tự chủ (Trainor & Stamos, 2011). Ở trẻ sơ sinh, nguyên nhân hay gặp là mặc quá ấm hoặc để trong môi trường quá nóng (Naseh & Taslimi-Taleghani, 2020). Khi nhiệt độ rất cao (≥ 41,1°C), ngoài nhiễm trùng cần nghĩ đến hội chứng ác tính do thuốc an thần kinh, ngộ độc và say nóng (Trautner et al., 2006). Trẻ tăng thân nhiệt có da nóng, khô và có thể rối loạn thần kinh trung ương như mê sảng, co giật hoặc hôn mê. Tác động có hại lên chức năng sinh lý của cơ thể xuất hiện khi nhiệt độ vượt 41–42°C, vì vậy tăng thân nhiệt cần được xử trí ngay (Sullivan et al., 2011).
+Ngược lại, tăng thân nhiệt (*hyperthermia*) là một tình trạng bệnh lý hiếm gặp, khác với sốt về cơ chế. Trong sốt, chất gây sốt làm tăng điểm điều nhiệt (*set point*) của vùng dưới đồi. Trong tăng thân nhiệt, điểm điều nhiệt không đổi nhưng sinh nhiệt vượt quá khả năng thải nhiệt. Nguyên nhân gồm say nóng do môi trường, tăng thân nhiệt ác tính do tác dụng phụ của thuốc và rối loạn điều hoà thần kinh tự chủ (Trainor & Stamos, 2011). Ở trẻ sơ sinh, nguyên nhân hay gặp là mặc quá ấm hoặc để trong môi trường quá nóng (Naseh & Taslimi-Taleghani, 2020). Trẻ tăng thân nhiệt có da nóng, khô và có thể rối loạn thần kinh trung ương như mê sảng, co giật hoặc hôn mê. Tác động có hại lên chức năng sinh lý của cơ thể xuất hiện khi nhiệt độ vượt 41–42°C, vì vậy tăng thân nhiệt cần được xử trí ngay (Sullivan et al., 2011).
 
 ### Vị trí và dụng cụ đo nhiệt độ
 
@@ -54,7 +54,7 @@ Các dụng cụ đo nhiệt độ thường gặp khác nhau về nguyên lý v
 | Nhiệt kế chấm hoá học (*chemical dot thermometer*) | Que nhựa dùng một lần, trên que có dãy chấm hoá chất, mỗi chấm đổi màu ở một mức nhiệt (Morley et al., 1998) | Nách | Nên cân nhắc chuyển sang loại khác khi trẻ cần đo nhiều lần (NICE, 2019) |
 | Nhiệt kế tai hồng ngoại (*infrared tympanic thermometer*) | Đo bức xạ hồng ngoại phát ra từ màng nhĩ. Màng nhĩ có chung nguồn cấp máu với vùng dưới đồi nên về lý thuyết phản ánh nhiệt độ trung tâm (Nimah et al., 2006) | Tai | Tương quan kém với nhiệt độ hậu môn ở trẻ dưới 3 tháng (Siberry et al., 2002). NICE chỉ khuyến cáo dùng từ 4 tuần tuổi (NICE, 2019) |
 | Nhiệt kế động mạch thái dương (*temporal artery thermometer*) | Áp đầu đo vào da và vuốt ngang trán sang thái dương. Cảm biến hồng ngoại đo lặp lại nhiệt độ da và nhiệt độ môi trường, rồi tính ra nhiệt độ máu động mạch thái dương theo phương pháp cân bằng nhiệt (*heat balance*) (Schuh et al., 2004; Siberry et al., 2002) | Da trán – thái dương, có tiếp xúc | Độ nhạy phát hiện sốt theo nhiệt độ hậu môn dao động rộng giữa các nghiên cứu, từ 61,5% đến 90%; không được khuyến cáo thay thế nhiệt kế chuẩn (Forrest et al., 2017; Penning et al., 2011; Schuh et al., 2004) |
-| Nhiệt kế trán hồng ngoại (*infrared forehead skin thermometer*) | Hướng vào giữa trán, cách da 5–15 cm, không tiếp xúc. Chỉ đo nhiệt độ bề mặt da trán (Uslu et al., 2011) | Da giữa trán, không tiếp xúc | Ở trẻ sơ sinh bị bệnh, kết quả cao hơn nhiệt độ nách đo bằng nhiệt kế thuỷ ngân khoảng 0,5°C, nên không phù hợp cho nhóm này (Uslu et al., 2011) |
+| Nhiệt kế trán hồng ngoại (*infrared forehead skin thermometer*) | Hướng vào giữa trán, cách da 5–15 cm, không tiếp xúc. Chỉ đo nhiệt độ bề mặt da trán (Uslu et al., 2011) | Da giữa trán, không tiếp xúc |  |
 | Miếng dán trán hoá học (*forehead chemical thermometer*) | Miếng dán tinh thể lỏng (*liquid crystal*) đổi màu theo nhiệt độ da (El-Radhi & Barry, 2006) | Da trán, dán | Không đáng tin cậy, nhân viên y tế không nên dùng (NICE, 2019) |
 
 <!-- LĐ-7 -->
@@ -70,15 +70,15 @@ Các dụng cụ đo nhiệt độ thường gặp khác nhau về nguyên lý v
 
     **Nhiệt kế tai hồng ngoại**
 
-    - **Chênh lệch so với nhiệt độ hậu môn:** trung bình chỉ 0,05°C, nhưng trên cùng một trẻ có thể lệch tới khoảng 1°C theo cả hai chiều (Mogensen et al., 2018). 
+    - **Chênh lệch so với nhiệt độ hậu môn:** trung bình chỉ 0,05°C, nhưng trên cùng một trẻ có thể lệch tới khoảng 1°C theo cả hai chiều (Mogensen et al., 2018).
     - **Độ nhạy, độ đặc hiệu:** tổng hợp các nghiên cứu so với nhiệt độ hậu môn cho độ nhạy 63,7% và độ đặc hiệu 95,2%, tức bỏ sót 3–4 trên 10 trẻ sốt (Dodd et al., 2006). Độ nhạy thay đổi theo tuổi, chỉ vượt 90% ở trẻ 6 tháng đến 5 tuổi (Mogensen et al., 2018). Như vậy, khi nhiệt kế tai báo bình thường thì chưa loại trừ được sốt, còn khi báo sốt thì trẻ nhiều khả năng sốt thật.
     - **Lưu ý khi đo:** viêm tai hoặc ráy tai có thể làm sai kết quả. Ở nhũ nhi khoảng 1 tháng tuổi, cấu trúc ống tai chưa cho phép thiết bị đo được nhiệt độ màng nhĩ (Oguz et al., 2018) và tương quan kém với nhiệt độ hậu môn ở trẻ dưới 3 tháng (Siberry et al., 2002).
 
     **Nhiệt kế động mạch thái dương**
 
-    - **Chênh lệch so với nhiệt độ hậu môn:** trung bình nhỏ, khoảng 0,1–0,2°C (Forrest et al., 2017; Mogensen et al., 2018; Penning et al., 2011; Schuh et al., 2004), nhưng trên cùng một trẻ có thể lệch tới 1,2–1,5°C theo cả hai chiều (Mogensen et al., 2018). Ở trẻ dưới 4 tuổi tại cấp cứu, 15% số lần đo lệch hơn 1°C, so với 39% khi đo nách (Reynolds et al., 2014).
-    - **Độ nhạy, độ đặc hiệu:** với ngưỡng 38,0°C, nhiệt kế động mạch thái dương chỉ phát hiện khoảng 6–8 trên 10 trẻ sốt (độ nhạy 61,5–81%), nhưng ít khi báo sốt nhầm (độ đặc hiệu 90–98,3%) (Forrest et al., 2017; Mogensen et al., 2018; Penning et al., 2011). Hạ ngưỡng xuống 37,7°C giúp phát hiện thêm trẻ sốt, độ nhạy tăng lên 75–90% tuỳ nghiên cứu (Forrest et al., 2017; Schuh et al., 2004). Như vậy, với ngưỡng thông thường, kết quả bình thường chưa loại trừ được sốt.
-    - **Lưu ý khi đo:** vuốt đầu đo chậm từ giữa trán sang ngang đến chân tóc và giữ đầu đo tiếp xúc liên tục với da (Schuh et al., 2004). Khi trẻ ra mồ hôi, đặt thêm đầu đo ở da sau tai vài giây để hiệu chỉnh (Penning et al., 2011). Khi cha mẹ tự đo bằng máy dùng tại nhà, phép đo chỉ phát hiện được 67% trẻ sốt (Schuh et al., 2004). Loại nhiệt kế này không phù hợp cho nhũ nhi nhỏ (Siberry et al., 2002).
+    - **Chênh lệch so với nhiệt độ hậu môn:** trung bình nhỏ, khoảng 0,1–0,2°C (Forrest et al., 2017; Mogensen et al., 2018; Penning et al., 2011; Schuh et al., 2004), nhưng trên cùng một trẻ có thể lệch tới 1,2–1,5°C theo cả hai chiều (Mogensen et al., 2018).
+    - **Độ nhạy, độ đặc hiệu:** với ngưỡng 38,0°C, nhiệt kế động mạch thái dương chỉ phát hiện khoảng 6–8 trên 10 trẻ sốt (độ nhạy 61,5–81%), nhưng ít khi báo sốt nhầm (độ đặc hiệu 90–98,3%) (Forrest et al., 2017; Mogensen et al., 2018; Penning et al., 2011). Hạ ngưỡng xuống 37,7°C giúp phát hiện thêm trẻ sốt, độ nhạy tăng lên 75–90% tuỳ nghiên cứu (Forrest et al., 2017; Schuh et al., 2004).
+    - **Lưu ý khi đo:** vuốt đầu đo chậm từ giữa trán sang ngang đến chân tóc và giữ đầu đo tiếp xúc liên tục với da (Schuh et al., 2004). Khi trẻ ra mồ hôi, đặt thêm đầu đo ở da sau tai vài giây để hiệu chỉnh (Penning et al., 2011). Loại nhiệt kế này không phù hợp cho nhũ nhi nhỏ (Siberry et al., 2002).
 
     **Nhiệt kế trán hồng ngoại**
 
@@ -92,7 +92,7 @@ Các dụng cụ đo nhiệt độ thường gặp khác nhau về nguyên lý v
     - **Trẻ 4 tuần đến 5 tuổi:** đo nách (nhiệt kế điện tử hoặc nhiệt kế chấm hoá học) hoặc đo tai bằng nhiệt kế hồng ngoại.
 
 <!-- LĐ-6 -->
-Nhiệt độ hậu môn thường được xem là chuẩn tham chiếu ở trẻ nhỏ vì nhiệt độ nách và tai kém tin cậy, nhất là khi nhiệt độ cao (Ishimine, 2006; Mogensen et al., 2018; Rack et al., 2012). Các hướng dẫn cho nhũ nhi và trẻ dưới 2 tuổi tại cấp cứu cũng lấy nhiệt độ hậu môn ≥ 38,0°C làm tiêu chuẩn chọn bệnh (ACEP, 2016; Pantell et al., 2021). Tuy nhiên, một số hướng dẫn khuyến cáo không đo thường quy ở miệng và hậu môn cho trẻ 0–5 tuổi (NICE, 2019; Richardson & Lakhanpaul, 2008). Các lý do tránh đo hậu môn gồm: phải cởi đồ và gây khó chịu cho trẻ, chống chỉ định tương đối ở trẻ suy giảm miễn dịch, có báo cáo hiếm gặp về thủng trực tràng và lây truyền mầm bệnh (Schuh et al., 2004), kém chính xác khi thân nhiệt quá cao hoặc quá thấp (Nimah et al., 2006), và cả người bệnh lẫn bác sĩ ở tuyến chăm sóc ban đầu đều không chấp nhận cách đo này (Hay et al., 2004). Đo hậu môn đặc biệt không được khuyến khích ở trẻ sơ sinh, nhũ nhi và trẻ giảm bạch cầu trung tính (Oguz et al., 2018).
+Nhiệt độ hậu môn thường được xem là chuẩn tham chiếu ở trẻ nhỏ vì nhiệt độ nách và tai kém tin cậy, nhất là khi nhiệt độ cao (Ishimine, 2006; Mogensen et al., 2018; Rack et al., 2012). Tuy nhiên, một số hướng dẫn khuyến cáo không đo thường quy ở miệng và hậu môn cho trẻ 0–5 tuổi (NICE, 2019; Richardson & Lakhanpaul, 2008). Các lý do tránh đo hậu môn gồm: phải cởi đồ và gây khó chịu cho trẻ, chống chỉ định tương đối ở trẻ suy giảm miễn dịch, có báo cáo hiếm gặp về thủng trực tràng và lây truyền mầm bệnh (Schuh et al., 2004), kém chính xác khi thân nhiệt quá cao hoặc quá thấp (Nimah et al., 2006) và cả người bệnh lẫn bác sĩ ở tuyến chăm sóc ban đầu đều không chấp nhận cách đo này (Hay et al., 2004). *Đo hậu môn đặc biệt không được khuyến khích ở trẻ sơ sinh, nhũ nhi và trẻ giảm bạch cầu trung tính (Oguz et al., 2018).*
 
 ### Những điểm cần lưu ý khi ghi nhận sốt
 
@@ -100,8 +100,7 @@ Nhiệt độ hậu môn thường được xem là chuẩn tham chiếu ở tr�
 Nhiệt độ đo lúc khám không phải lúc nào cũng phản ánh đúng tình trạng sốt của trẻ:
 
 - **Thuốc hạ sốt:** trẻ dùng thuốc hạ sốt trong 4 giờ trước có thể có nhiệt độ lúc khám bình thường hoặc thấp hơn thực tế (ACEP, 2016).
-- **Nhiễm trùng nặng:** trẻ dưới 2 tuổi nhiễm trùng nặng có thể hạ thân nhiệt hoặc có nhiệt độ bình thường (ACEP, 2016). Trẻ hạ thân nhiệt (≤ 36,0°C) khi khởi phát nhiễm khuẩn huyết có kết cục xấu hơn (Straus et al., 2025).
-- **Tiền sử sốt nhưng hết sốt khi đến khám:** ở nhũ nhi < 90 ngày, tỷ lệ nhiễm khuẩn xâm lấn (*invasive bacterial infection*, IBI, gồm nhiễm khuẩn huyết và viêm màng não do vi khuẩn) là 2,4% ở cả trẻ hết sốt lúc khám và trẻ còn sốt (Mintegi et al., 2018).
+- **Nhiễm trùng nặng:** trẻ dưới 2 tuổi nhiễm trùng nặng có thể hạ thân nhiệt hoặc có nhiệt độ bình thường (ACEP, 2016). Trẻ hạ thân nhiệt (≤ 36,0°C) khi khởi phát nhiễm trùng huyết có kết cục xấu hơn (Straus et al., 2025).
 
 ### Cảm nhận sốt của cha mẹ
 
@@ -113,21 +112,18 @@ Cảm nhận sốt bằng tay của người chăm sóc có độ nhạy 87,5–
 
 ## Tiếp cận trẻ sốt theo 5 bước
 
-Khi gặp một trẻ sốt, người khám lần lượt trả lời 5 câu hỏi. Mỗi bước chỉ dùng một công cụ chính và dẫn đến một quyết định:
+Khi gặp một trẻ sốt, người khám lần lượt trả lời 5 câu hỏi:
 
 **Bảng 3.** Năm bước tiếp cận trẻ sốt
 
 | Bước | Câu hỏi | Công cụ chính | Quyết định |
 |---|---|---|---|
-| 1 | Trẻ có dấu hiệu cần cấp cứu không? | Đánh giá đường thở, hô hấp, tuần hoàn, tri giác; dấu hiệu nghi nhiễm khuẩn huyết | Có: xử trí cấp cứu ngay. Không: sang Bước 2 |
-| 2 | Trẻ có vẻ bệnh không? | Quan sát màu da, tương tác, mức tỉnh táo, tiếng khóc và kiểu thở | Có vẻ bệnh: xếp ngay vào nhóm đỏ. Trông khoẻ: sang Bước 3 |
+| 1 | Trẻ có dấu hiệu cần cấp cứu không? | Đánh giá đường thở, hô hấp, tuần hoàn, tri giác; dấu hiệu nghi nhiễm trùng huyết | Có: xử trí cấp cứu ngay. Không: sang Bước 2 |
+| 2 | Trẻ có vẻ bệnh không? | Quan sát mức tỉnh táo, tương tác, tiếng khóc, màu da và kiểu thở | Có vẻ bệnh: xếp ngay vào nhóm đỏ theo hệ thống đèn giao thông của NICE. Trông khoẻ: sang Bước 3 |
 | 3 | Nguy cơ bệnh nặng ở mức nào? | Bệnh sử, khám, sinh hiệu và hệ thống đèn giao thông của NICE | Xếp nhóm xanh, vàng hoặc đỏ |
 | 4 | Cần xét nghiệm và xử trí gì? | Khuyến cáo của NICE theo tuổi và theo nhóm nguy cơ | Mức xét nghiệm, kháng sinh, nơi theo dõi |
-| 5 | Nguyên nhân là gì? | Bốn nhóm hội chứng lâm sàng của WHO | Chẩn đoán và điều trị nguyên nhân |
+| 5 | Nguyên nhân là gì? | Bốn nhóm hội chứng lâm sàng của Tổ chức Y tế Thế giới (*World Health Organization*, WHO) | Chẩn đoán và điều trị nguyên nhân |
 
-Trình tự của ba bước đầu dựa theo NICE (2019): tìm dấu hiệu đe doạ tính mạng, nghĩ đến nhiễm khuẩn huyết, rồi mới phân độ nguy cơ. Trẻ được cấp cứu ở Bước 1 hoặc xếp nhóm đỏ ở Bước 2 vẫn cần được hỏi bệnh sử và khám đầy đủ để tìm ổ nhiễm, song song với xử trí.
-
-Hệ thống đèn giao thông của NICE chỉ dùng cho trẻ dưới 5 tuổi. Với trẻ từ 5 tuổi trở lên, Bước 1, Bước 2 và Bước 5 vẫn áp dụng được, còn mức xét nghiệm được quyết định theo đánh giá lâm sàng.
 
 ## Bước 1: Trẻ có dấu hiệu cần cấp cứu không?
 
@@ -143,28 +139,48 @@ Dấu hiệu đe doạ tính mạng được tìm theo trình tự đường th�
 | Đường thở | Đường thở bị tắc nghẽn hoặc có nguy cơ tắc nghẽn | Thông đường thở |
 | Hô hấp | Ngưng thở, tím trung ương, độ bão hoà oxy đo qua da (SpO2) < 90% khi thở khí trời | Thở oxy khi có sốc hoặc SpO2 < 92% khi thở khí trời. Bóp bóng khi ngưng thở |
 | Tuần hoàn (sốc) | Tay chân lạnh, thời gian đổ đầy mao mạch (*capillary refill time*, CRT) > 3 giây, mạch nhanh và yếu, hạ huyết áp, giảm ý thức | Bù ngay natri clorid 0,9% 10 mL/kg đường tĩnh mạch, theo dõi sát và lặp lại khi cần. Dùng ngay kháng sinh đường tiêm. Riêng sốc sốt xuất huyết Dengue được truyền dịch theo phác đồ của Bộ Y tế |
-| Tri giác | Không đánh thức được hoặc giảm ý thức | Không đánh thức được: dùng ngay kháng sinh đường tiêm. Giảm ý thức: cân nhắc dùng ngay kháng sinh đường tiêm, đồng thời tìm dấu hiệu viêm màng não và viêm não do virus herpes simplex (HSV). Dùng aciclovir đường tĩnh mạch khi lâm sàng gợi ý viêm não do HSV |
+| Tri giác | Không đánh thức được hoặc giảm ý thức | Dùng ngay kháng sinh đường tiêm, đồng thời tìm dấu hiệu viêm màng não và viêm não do virus herpes simplex (HSV). Dùng aciclovir đường tĩnh mạch khi lâm sàng gợi ý viêm não do HSV |
 | Co giật | Đang co giật | Cắt cơn và kiểm tra đường huyết |
-| Nghi nhiễm não mô cầu | Ban không mất khi ấn, nhất là khi trẻ có vẻ bệnh, ban > 2 mm, CRT ≥ 3 giây hoặc cổ cứng | Dùng kháng sinh đường tiêm sớm nhất có thể |
+| Nghi nhiễm não mô cầu | Ban không mất khi ấn, nhất là khi trẻ có vẻ bệnh, ban > 2 mm | Dùng kháng sinh đường tiêm sớm nhất có thể |
 
-<small>Nguồn: BYT (2023), NICE (2019, 2025) và WHO (2013).</small>
+<small>Nguồn: tổng hợp (Bộ Y tế [BYT], 2023; NICE, 2019; NICE, 2025; WHO, 2013).</small>
 
-Kháng sinh ban đầu là cephalosporin thế hệ 3, ví dụ cefotaxime hoặc ceftriaxone. Trẻ dưới 3 tháng cần thêm một kháng sinh có tác dụng với *Listeria*, ví dụ ampicillin hoặc amoxicillin. Trẻ có sốc, không đánh thức được hoặc nghi nhiễm não mô cầu cần được bác sĩ nhi có kinh nghiệm đánh giá khẩn và cân nhắc chuyển khoa hồi sức (NICE, 2019).
+Kháng sinh đường tiêm ban đầu là cephalosporin thế hệ 3, ví dụ cefotaxime hoặc ceftriaxone. Trẻ dưới 3 tháng cần thêm một kháng sinh có tác dụng với *Listeria*, ví dụ ampicillin hoặc amoxicillin. Trẻ có sốc, không đánh thức được hoặc nghi nhiễm não mô cầu cần được bác sĩ nhi có kinh nghiệm đánh giá khẩn và cân nhắc chuyển khoa hồi sức (NICE, 2019).
 
-### Nghi ngờ nhiễm khuẩn huyết và sốc nhiễm khuẩn
+### Nhiễm trùng huyết và sốc nhiễm trùng
 
-<!-- LĐ-14, LĐ-15 -->
-Nhiễm khuẩn huyết (*sepsis*) là tình trạng rối loạn chức năng cơ quan đe doạ tính mạng do đáp ứng mất điều hoà của cơ thể với nhiễm trùng (NICE, 2019). Trong bài này, khi nói về nhiễm khuẩn xâm lấn và nhiễm khuẩn huyết ẩn, "nhiễm khuẩn huyết" được hiểu là có vi khuẩn trong máu (*bacteremia*).
+#### Định nghĩa
 
-Sốc nhiễm khuẩn biểu hiện bằng tay lạnh, tưới máu ngoại biên kém với CRT > 3 giây, mạch nhanh và yếu, hạ huyết áp và giảm ý thức (WHO, 2013). Ở trẻ em, hạ huyết áp là dấu hiệu muộn của sốc nhiễm khuẩn. Nhịp tim nhanh và CRT kéo dài xuất hiện sớm hơn. Một nghiên cứu tại khoa cấp cứu ghi nhận nhịp tim là dấu hiệu sinh tồn nhạy nhất để dự đoán mức độ nặng của nhiễm trùng (Romaine et al., 2020). Vì vậy, sốc cần được nhận diện qua nhịp tim, tưới máu ngoại biên và tri giác, không chờ đến khi trẻ hạ huyết áp.
+<!-- LĐ-14 -->
+Nhiễm trùng huyết (*sepsis*) là tình trạng nhiễm trùng dẫn đến rối loạn chức năng cơ quan, đe doạ tính mạng (Weiss et al., 2026). Sốc nhiễm trùng (*septic shock*) là thể nặng của nhiễm trùng huyết, trong đó trẻ có rối loạn chức năng tim mạch (Schlapbach et al., 2024; Weiss et al., 2026).
 
-Ở trẻ có dấu hiệu nhiễm trùng, cần nghi ngờ nhiễm khuẩn huyết khi trẻ thay đổi hành vi, tuần hoàn hoặc hô hấp so với bình thường, và khi cha mẹ thấy trẻ khác hẳn mọi ngày. Trẻ nhiễm khuẩn huyết có thể chỉ có biểu hiện không đặc hiệu và không sốt cao (NICE, 2025). **Khi đã nghi ngờ nhiễm khuẩn huyết**, dùng các tiêu chí của NICE để xác định mức khẩn cấp. Với trẻ dưới 5 tuổi, các tiêu chí như sau (NICE, 2025):
+Nhiễm trùng huyết khác với du khuẩn huyết (*bacteremia*):
 
-**Bảng 5.** Tiêu chí phân tầng nguy cơ ở trẻ dưới 5 tuổi nghi nhiễm khuẩn huyết
+- Du khuẩn huyết là có vi khuẩn gây bệnh trong máu, được xác định bằng cấy máu (Yilmaz et al., 2008). Trẻ du khuẩn huyết có thể vẫn trông khoẻ, gọi là du khuẩn huyết ẩn (*occult bacteremia*) (Berezin & Iazzetti, 2006).
+- Nhiễm trùng huyết được xác định bằng rối loạn chức năng cơ quan ở trẻ nghi ngờ hoặc đã xác định nhiễm trùng, không bắt buộc cấy máu dương tính (Schlapbach et al., 2024).
+
+#### Khi nào nghi ngờ nhiễm trùng huyết?
+
+<!-- LĐ-15 -->
+Các hướng dẫn được dùng trong bài không đưa ra một ngưỡng cụ thể để bắt đầu nghi ngờ nhiễm trùng huyết. Theo NICE, người khám cần đặt câu hỏi "trẻ này có thể bị nhiễm trùng huyết không?" ở mọi trẻ có biểu hiện gợi ý nhiễm trùng, và chủ động tìm các bất thường mới xuất hiện ở ba nhóm sau (NICE, 2025):
+
+- Tri giác và tương tác (*behaviour*): khó đánh thức, kích thích, không cười, đáp ứng kém với người xung quanh, giảm hoạt động, khóc yếu, the thé hoặc liên tục.
+- Tuần hoàn (*circulation*): da tái, nổi bông hoặc tím, tay chân lạnh, CRT ≥ 3 giây, nhịp tim nhanh, tiểu ít.
+- Hô hấp (*respiration*): thở nhanh, thở rên, phập phồng cánh mũi, ngưng thở, SpO2 giảm.
+
+WHO khuyến cáo nghĩ đến nhiễm trùng huyết khi trẻ sốt cấp, bệnh rất nặng mà không tìm được nguyên nhân khác. Các dấu hiệu cần tìm gồm lú lẫn hoặc li bì, không uống hoặc không bú được, nôn tất cả mọi thứ, co giật, thở nhanh và ban xuất huyết (WHO, 2013).
+
+Khi có sốc nhiễm trùng, trẻ có chi lạnh, tưới máu ngoại biên kém với CRT > 3 giây, mạch nhanh và yếu, hạ huyết áp và giảm ý thức (WHO, 2013). Ở trẻ em, hạ huyết áp là dấu hiệu muộn của sốc nhiễm trùng. Nhịp tim nhanh và CRT kéo dài xuất hiện sớm hơn. *Vì vậy, sốc cần được nhận diện qua nhịp tim tăng, tưới máu ngoại biên kém và suy giảm tình trạng ý thức, không chờ đến khi trẻ hạ huyết áp.*
+
+#### Phân tầng nguy cơ và xử trí khi đã nghi ngờ
+
+**Khi đã nghi ngờ nhiễm trùng huyết**, dùng các tiêu chí của NICE để xác định mức khẩn cấp. Với trẻ dưới 5 tuổi, các tiêu chí như sau (NICE, 2025):
+
+**Bảng 5.** Tiêu chí phân tầng nguy cơ ở trẻ dưới 5 tuổi nghi nhiễm trùng huyết
 
 | Nhóm | Nguy cơ cao | Nguy cơ trung bình – cao |
 |---|---|---|
-| Hành vi | Không đáp ứng với tương tác xã hội, nhân viên y tế nhận thấy trẻ trông có vẻ bệnh, không đánh thức được hoặc không duy trì được trạng thái tỉnh khi được đánh thức, khóc yếu, the thé hoặc liên tục | Đáp ứng không bình thường với tương tác xã hội, không cười, chỉ thức khi kích thích lâu, giảm hoạt động, cha mẹ lo lắng vì trẻ khác thường |
+| Tri giác và tương tác | Không đáp ứng với tương tác xã hội, nhân viên y tế nhận thấy trẻ trông có vẻ bệnh, không đánh thức được hoặc không duy trì được trạng thái tỉnh khi được đánh thức, khóc yếu, the thé hoặc liên tục | Đáp ứng không bình thường với tương tác xã hội, không cười, chỉ thức khi kích thích lâu, giảm hoạt động, cha mẹ lo lắng vì trẻ khác thường |
 | Hô hấp | Thở rên, ngưng thở, SpO2 < 90% khi thở khí trời hoặc tăng nhu cầu oxy | Phập phồng cánh mũi, SpO2 < 92% khi thở khí trời hoặc tăng nhu cầu oxy |
 | Nhịp thở (lần/phút) | Dưới 1 tuổi: ≥ 60<br>1–2 tuổi: ≥ 50<br>3–4 tuổi: ≥ 40 | Dưới 1 tuổi: 50–59<br>1–2 tuổi: 40–49<br>3–4 tuổi: 35–39 |
 | Nhịp tim (lần/phút) | Dưới 1 tuổi: ≥ 160<br>1–2 tuổi: ≥ 150<br>3–4 tuổi: ≥ 140<br>Mọi tuổi: < 60 | Dưới 1 tuổi: 150–159<br>1–2 tuổi: 140–149<br>3–4 tuổi: 130–139 |
@@ -172,7 +188,21 @@ Sốc nhiễm khuẩn biểu hiện bằng tay lạnh, tưới máu ngoại biê
 | Nhiệt độ | Mọi tuổi: < 36°C<br>Dưới 3 tháng: ≥ 38°C | 3–6 tháng: ≥ 39°C |
 | Khác | | Đau chân |
 
-Bảng này không dùng để sàng lọc mọi trẻ sốt. Một số ngưỡng khác với hệ thống đèn giao thông ở Bước 3 vì hai bảng trả lời hai câu hỏi khác nhau: bảng này xác định trẻ nghi nhiễm khuẩn huyết cần điều trị nhanh đến đâu, còn hệ thống đèn giao thông ước tính nguy cơ bệnh nặng ở trẻ sốt nói chung. Nhiệt độ ≥ 38°C ở trẻ dưới 3 tháng là dấu hiệu nguy cơ cao trong cả hai bảng. Nếu trẻ dưới 3 tháng không có dấu hiệu nào khác gợi ý nhiễm khuẩn huyết, trẻ được xét nghiệm và điều trị như trình bày ở Bước 4.
+
+
+**Bảng 6.** Phân tầng nguy cơ bệnh nặng hoặc tử vong ở trẻ 5–11 tuổi đã được nghi ngờ nhiễm trùng huyết
+
+| Nhóm | Nguy cơ cao | Nguy cơ trung bình – cao |
+|---|---|---|
+| Tri giác và tương tác | Có bằng chứng khách quan về thay đổi hành vi hoặc tri giác, nhân viên y tế nhận thấy trẻ trông có vẻ bệnh, không đánh thức được hoặc không duy trì được trạng thái tỉnh khi được đánh thức | Hành vi không bình thường, giảm hoạt động, cha mẹ lo lắng vì trẻ khác thường |
+| Hô hấp | SpO2 < 90% khi thở khí trời hoặc tăng nhu cầu oxy | SpO2 < 92% khi thở khí trời hoặc tăng nhu cầu oxy |
+| Nhịp thở (lần/phút) | 5 tuổi: ≥ 29<br>6–7 tuổi: ≥ 27<br>8–11 tuổi: ≥ 25 | 5 tuổi: 24–28<br>6–7 tuổi: 24–26<br>8–11 tuổi: 22–24 |
+| Nhịp tim (lần/phút) | 5 tuổi: ≥ 130<br>6–7 tuổi: ≥ 120<br>8–11 tuổi: ≥ 115<br>Mọi tuổi: < 60 | 5 tuổi: 120–129<br>6–7 tuổi: 110–119<br>8–11 tuổi: 105–114 |
+| Tuần hoàn và da | Da nổi bông hoặc xám, tím da, môi hoặc lưỡi, ban xuất huyết không mất khi ấn | CRT ≥ 3 giây, giảm lượng nước tiểu (nếu có đặt thông tiểu: < 1 mL/kg/giờ), tay chân lạnh |
+| Nhiệt độ | | Nhiệt độ tai < 36°C |
+| Khác | | Đau chân |
+
+<small>Nguồn: NICE (2025).</small>
 
 Xử trí ở trẻ dưới 12 tuổi tại bệnh viện được quyết định theo mức nguy cơ (NICE, 2025):
 
@@ -181,21 +211,57 @@ Xử trí ở trẻ dưới 12 tuổi tại bệnh viện được quyết đị
 - **Nguy cơ trung bình – cao, chỉ 1 tiêu chí:** đánh giá lại trong vòng 1 giờ, làm xét nghiệm máu khi có chỉ định. Nếu chưa có chẩn đoán xác định, đánh giá lại ít nhất mỗi giờ và bác sĩ có kinh nghiệm quyết định có dùng kháng sinh hay không trong vòng 3 giờ.
 - **Nguy cơ thấp (không có tiêu chí nào):** xử trí theo đánh giá lâm sàng.
 
-??? info "Tiêu chuẩn Phoenix trong chẩn đoán nhiễm khuẩn huyết"
 
-    Năm 2024, Hiệp hội Hồi sức Hoa Kỳ (*Society of Critical Care Medicine*, SCCM) công bố tiêu chuẩn Phoenix (*Phoenix Sepsis Criteria*), thay cho tiêu chuẩn năm 2005 dựa trên hội chứng đáp ứng viêm toàn thân (*systemic inflammatory response syndrome*, SIRS). Theo tiêu chuẩn này, nhiễm khuẩn huyết ở trẻ dưới 18 tuổi được xác định khi trẻ nghi ngờ nhiễm trùng và có ít nhất 2 điểm Phoenix, phản ánh rối loạn chức năng hô hấp, tim mạch, đông máu và/hoặc thần kinh. Sốc nhiễm khuẩn là nhiễm khuẩn huyết kèm ít nhất 1 điểm tim mạch, gồm hạ huyết áp nặng theo tuổi, lactate máu > 5 mmol/L hoặc cần thuốc vận mạch (Schlapbach et al., 2024). Tiêu chuẩn Phoenix cần có kết quả xét nghiệm và chỉ xác định được khi rối loạn chức năng cơ quan đã xảy ra, nên không dùng để sàng lọc sớm tại giường bệnh (Schlapbach et al., 2024).
+**Bảng 7.** Xử trí tại bệnh viện theo mức nguy cơ ở trẻ dưới 12 tuổi nghi nhiễm trùng huyết
+
+| Việc cần làm | Nguy cơ cao<br>(≥ 1 tiêu chí nguy cơ cao) | Nguy cơ trung bình – cao<br>(≥ 2 tiêu chí) | Nguy cơ trung bình – cao<br>(chỉ 1 tiêu chí) | Nguy cơ thấp<br>(không có tiêu chí nào) |
+|---|---|---|---|---|
+| **Đánh giá** | Bác sĩ có kinh nghiệm đánh giá khẩn | Đánh giá lại kèm kết quả lactate trong vòng 1 giờ | Đánh giá lại trong vòng 1 giờ | Theo lâm sàng |
+| **Xét nghiệm máu*** | Làm ngay | Làm ngay | Khi có chỉ định | Theo lâm sàng |
+| **Kháng sinh** | Phổ rộng, trong vòng 1 giờ | Nếu chưa có chẩn đoán xác định: bác sĩ có kinh nghiệm quyết định trong vòng 3 giờ | Nếu chưa có chẩn đoán xác định: bác sĩ có kinh nghiệm quyết định trong vòng 3 giờ | Theo lâm sàng |
+| **Xử trí theo lactate** | > 4 mmol/L: bù dịch tĩnh mạch trong vòng 1 giờ và chuyển khoa hồi sức<br>2–4 mmol/L: bù dịch tĩnh mạch trong vòng 1 giờ | > 2 mmol/L: xử trí như nguy cơ cao<br>≤ 2 mmol/L: tiếp tục theo cột này | – | – |
+
+<small>\* Các xét nghiệm mà NICE (2025) đề xuất là: công thức máu, CRP, chức năng gan, urê, creatinin, điện giải đồ, đông máu, cấy máu và khí máu tĩnh mạch.</small>
+
+#### Tiêu chí chẩn đoán nhiễm trùng huyết
+
+Nhiễm trùng huyết ở trẻ dưới 18 tuổi được chẩn đoán theo tiêu chuẩn Phoenix (*Phoenix Sepsis Criteria*) năm 2024 (Schlapbach et al., 2024):
+
+- **Nhiễm trùng huyết:** trẻ nghi ngờ hoặc đã xác định nhiễm trùng và có tổng điểm Phoenix ≥ 2.
+- **Sốc nhiễm trùng:** trẻ nhiễm trùng huyết có ≥ 1 điểm tim mạch, tức là có ít nhất một trong các dấu hiệu: hạ huyết áp nặng theo tuổi, lactate máu ≥ 5 mmol/L hoặc cần dùng thuốc vận mạch.
+
+Tiêu chuẩn này không áp dụng cho trẻ sinh non có tuổi hiệu chỉnh dưới 37 tuần và trẻ còn trong đợt nằm viện lúc sinh. Tiêu chuẩn cũ dựa trên hội chứng đáp ứng viêm toàn thân (*systemic inflammatory response syndrome*, SIRS) không còn được dùng để chẩn đoán nhiễm trùng huyết ở trẻ em (Schlapbach et al., 2024).
+
+*Tiêu chuẩn Phoenix dùng để chẩn đoán, không dùng để sàng lọc hoặc nhận diện sớm (Schlapbach et al., 2024). Khi đã nghi ngờ nhiễm trùng huyết, cần xử trí theo mức nguy cơ ở trên, không chờ đủ điểm Phoenix.*
+
+??? info "Thang điểm Phoenix"
+
+    Điểm hô hấp được tính theo tỷ số giữa áp suất riêng phần oxy máu động mạch (PaO2) hoặc SpO2 với nồng độ oxy khí hít vào (FiO2). D-dimer được tính theo đơn vị tương đương fibrinogen (*fibrinogen equivalent units*, FEU).
+
+    **Bảng 8.** Thang điểm Phoenix trong chẩn đoán nhiễm trùng huyết ở trẻ em
+
+    | Cơ quan | 0 điểm | 1 điểm | 2 điểm | 3 điểm |
+    |---|---|---|---|---|
+    | **Hô hấp** (0–3 điểm) | PaO2/FiO2 ≥ 400 hoặc SpO2/FiO2 ≥ 292 | PaO2/FiO2 < 400 hoặc SpO2/FiO2 < 292, đang được hỗ trợ hô hấp dưới bất kỳ hình thức nào | PaO2/FiO2 100–200 hoặc SpO2/FiO2 148–220, kèm thở máy xâm lấn | PaO2/FiO2 < 100 hoặc SpO2/FiO2 < 148, kèm thở máy xâm lấn |
+    | **Tim mạch** (0–6 điểm, cộng điểm của 3 mục) | | *1 điểm cho mỗi mục* | *2 điểm cho mỗi mục* | |
+    | – Thuốc vận mạch | Không dùng | 1 thuốc | ≥ 2 thuốc | |
+    | – Lactate máu (mmol/L) | < 5 | 5–10,9 | ≥ 11 | |
+    | – Huyết áp trung bình (mmHg) | Dưới 1 tháng: > 30<br>1–11 tháng: > 38<br>1 đến < 2 tuổi: > 43<br>2 đến < 5 tuổi: > 44<br>5 đến < 12 tuổi: > 48<br>12–17 tuổi: > 51 | Dưới 1 tháng: 17–30<br>1–11 tháng: 25–38<br>1 đến < 2 tuổi: 31–43<br>2 đến < 5 tuổi: 32–44<br>5 đến < 12 tuổi: 36–48<br>12–17 tuổi: 38–51 | Dưới 1 tháng: < 17<br>1–11 tháng: < 25<br>1 đến < 2 tuổi: < 31<br>2 đến < 5 tuổi: < 32<br>5 đến < 12 tuổi: < 36<br>12–17 tuổi: < 38 | |
+    | **Đông máu** (tối đa 2 điểm) | Không có bất thường nào ở cột 1 điểm | *1 điểm cho mỗi mục:*<br>Tiểu cầu < 100 × 10⁹/L<br>Tỷ số bình thường hoá quốc tế (*international normalized ratio*, INR) > 1,3<br>D-dimer > 2 mg/L FEU<br>Fibrinogen < 100 mg/dL | | |
+    | **Thần kinh** (0–2 điểm) | Điểm hôn mê Glasgow > 10 và đồng tử còn phản xạ | Điểm hôn mê Glasgow ≤ 10 | Đồng tử hai bên mất phản xạ | |
+
+    <small>SpO2/FiO2 chỉ được tính khi SpO2 ≤ 97%. Mục nào không đo được thì tính 0 điểm. Nguồn: Schlapbach et al. (2024).</small>
+
 
 ### Các bệnh cần lưu ý ở Việt Nam khi đánh giá dấu hiệu nặng
 
-Các bảng của NICE được xây dựng cho nước Anh nên không có dấu hiệu nặng đặc trưng của sốt xuất huyết Dengue và tay chân miệng. Hai bệnh này có thể trở nặng nhanh ở trẻ ban đầu trông tương đối khoẻ, nên cần được chủ động tìm ở mọi trẻ sốt tại Việt Nam.
-
 #### Sốt xuất huyết Dengue
 
-Dengue là nguyên nhân sốt thường gặp và dễ bị bỏ sót. Trong một nghiên cứu tại tuyến y tế cơ sở ở Bình Thuận, 33,6% bệnh nhân sốt cấp tính không rõ nguyên nhân được xác định mắc Dengue cấp bằng huyết thanh chẩn đoán. Nghiên cứu gồm cả trẻ em và người lớn. Trong số bệnh nhân không được chẩn đoán lâm sàng là Dengue, 32,5% có huyết thanh dương tính (Phuong et al., 2006).
+Virus Dengue là nguyên nhân sốt thường gặp và dễ bị bỏ sót. Trong một nghiên cứu tại tuyến y tế cơ sở ở Bình Thuận, 33,6% bệnh nhân sốt cấp tính không rõ nguyên nhân được xác định mắc Dengue cấp bằng huyết thanh chẩn đoán. Nghiên cứu gồm cả trẻ em và người lớn (Phuong et al., 2006).
 
-- **Khi nào cần nghĩ đến:** trẻ ở vùng có Dengue lưu hành và sốt trên 2 ngày. Đau đầu, đau sau hốc mắt, đau cơ khớp, đau bụng, nôn hoặc phát ban có thể có nhưng không phải lúc nào cũng có (WHO, 2013).
-- **Thời điểm nguy hiểm:** thường từ ngày 3 đến ngày 7 của bệnh. Trẻ có thể còn sốt hoặc đã giảm sốt, nên hết sốt trong giai đoạn này không có nghĩa là trẻ đã khỏi (BYT, 2023).
-- **Dấu hiệu cảnh báo, chỉ cần có ít nhất một dấu hiệu (BYT, 2023):**
+- Bệnh cần được nghĩ đến khi trẻ ở vùng có Dengue lưu hành và sốt trên 2 ngày. Trẻ có thể kèm đau đầu, đau sau hốc mắt, đau cơ khớp, đau bụng, nôn hoặc phát ban, nhưng các dấu hiệu này không phải lúc nào cũng có (WHO, 2013).
+- Thời điểm nguy hiểm thường từ ngày 3 đến ngày 7 của bệnh. Trẻ có thể còn sốt hoặc đã giảm sốt, nên hết sốt trong giai đoạn này không có nghĩa là trẻ đã khỏi (BYT, 2023).
+- Khi thăm khám, cần lưu ý tìm các dấu hiệu cảnh báo, chỉ cần có ít nhất một dấu hiệu (BYT, 2023):
     - Vật vã, lừ đừ hoặc li bì.
     - Đau bụng nhiều và liên tục, hoặc đau tăng ở vùng gan.
     - Nôn nhiều, từ 3 lần trong 1 giờ hoặc từ 4 lần trong 6 giờ.
@@ -205,42 +271,27 @@ Dengue là nguyên nhân sốt thường gặp và dễ bị bỏ sót. Trong m�
     - Hematocrit tăng kèm tiểu cầu giảm nhanh.
     - AST hoặc ALT ≥ 400 U/L.
     - Tràn dịch màng phổi hoặc màng bụng trên siêu âm hoặc X-quang.
-- **Dấu hiệu sốc:** hiệu áp (chênh lệch giữa huyết áp tâm thu và tâm trương) ≤ 20 mmHg, tay chân lạnh, CRT kéo dài, mạch nhanh và yếu. Hạ huyết áp tâm thu là dấu hiệu muộn. Mạch có thể không nhanh dù trẻ đã mất nhiều thể tích tuần hoàn (BYT, 2023; WHO, 2013).
+- Dấu hiệu sốc: hiệu áp (chênh lệch giữa huyết áp tâm thu và tâm trương) ≤ 20 mmHg, tay chân lạnh, CRT kéo dài, mạch nhanh và yếu. Hạ huyết áp tâm thu là dấu hiệu muộn. Mạch có thể không nhanh dù trẻ đã mất nhiều thể tích tuần hoàn (BYT, 2023; WHO, 2013).
 
 Trẻ có dấu hiệu cảnh báo cần được nhập viện điều trị (BYT, 2023). Không dùng aspirin hoặc thuốc kháng viêm không steroid (NSAID) như ibuprofen khi nghi Dengue vì có thể làm nặng thêm tình trạng chảy máu (WHO, 2013).
 
 #### Tay chân miệng
 
-Tay chân miệng có thể gây biến chứng thần kinh, tim mạch và hô hấp, thường xuất hiện từ ngày 2 đến ngày 5 và có thể đến ngày 7 của bệnh (BYT, 2024).
+Tay chân miệng có thể gây biến chứng thần kinh, tim mạch và hô hấp, thường xuất hiện từ ngày 2 đến ngày 5 và có thể đến ngày 7 của bệnh (BYT, 2024). Cần nghĩ đến tay chân miệng khi trẻ có loét miệng hoặc phỏng nước ở lòng bàn tay, lòng bàn chân, mông, gối, có hoặc không kèm sốt (BYT, 2024). Giật mình là dấu hiệu gợi ý tổn thương thần kinh trung ương và cần được hỏi chủ động. Giật mình thường xảy ra khi trẻ bắt đầu ngủ hoặc khi được đặt nằm ngửa và có thể không thấy lúc khám. Cần hỏi số lần giật mình trong 30 phút (BYT, 2024).
 
-- **Khi nào cần nghĩ đến:** trẻ có loét miệng hoặc phỏng nước ở lòng bàn tay, lòng bàn chân, mông, gối, có hoặc không kèm sốt (BYT, 2024).
-- **Giật mình là dấu hiệu phải hỏi chủ động**, vì thường xảy ra khi trẻ bắt đầu ngủ hoặc khi được đặt nằm ngửa và có thể không thấy lúc khám. Cần hỏi số lần giật mình trong 30 phút (BYT, 2024).
-
-**Bảng 6.** Dấu hiệu nặng của tay chân miệng theo phân độ của Bộ Y tế
-
-| Mức độ | Dấu hiệu, chỉ cần có ít nhất một dấu hiệu |
-|---|---|
-| Độ 2a | Bệnh sử giật mình dưới 2 lần/30 phút và không có lúc khám. Sốt ≥ 39°C hoặc sốt trên 2 ngày kèm nôn nhiều, lừ đừ, khó ngủ, quấy khóc vô cớ |
-| Độ 2b | Giật mình ghi nhận lúc khám hoặc bệnh sử giật mình từ 2 lần/30 phút trở lên. Giật mình kèm ngủ gà hoặc kèm mạch > 130 lần/phút khi không sốt. Mạch > 150 lần/phút khi không sốt. Run chi, run người, đi loạng choạng, rung giật nhãn cầu, lác mắt, yếu hoặc liệt chi, liệt thần kinh sọ. Tăng trương lực cơ. Rối loạn tri giác |
-| Độ 3 | Mạch > 170 lần/phút khi không sốt. Tăng huyết áp tâm thu theo tuổi. Thở nhanh, khó thở, thở rít hoặc SpO2 < 94%. Da nổi bông, vã mồ hôi, tay chân lạnh |
-| Độ 4 | Ngưng thở hoặc rối loạn nhịp thở. Tím tái hoặc SpO2 < 92%. Phù phổi cấp. Sốc |
-
-<small>Nguồn: BYT (2024).</small>
-
-Trẻ có dấu hiệu của độ 3 hoặc độ 4 cần được xử trí cấp cứu ngay. Khi trẻ đang sốt trên 38°C, ngưỡng mạch được hiệu chỉnh theo quy ước mạch tăng 10 nhịp cho mỗi 1°C thân nhiệt tăng (BYT, 2024).
 
 ## Bước 2: Trẻ có vẻ bệnh không?
 
 <!-- LĐ-33, LĐ-34 -->
 Vẻ ngoài lâm sàng là ấn tượng tổng thể của người khám về việc trẻ trông khoẻ (*well-appearing*) hay trông có vẻ bệnh (*ill-appearing*), dựa trên màu da, mức hoạt động, cách đáp ứng với tương tác và tiếng khóc (Dieckmann et al., 2010). Đánh giá này làm được ngay khi tiếp xúc với trẻ, trước khi chạm vào trẻ hoặc đo sinh hiệu. Các dấu hiệu dưới đây giúp người khám nhận định nhanh:
 
-**Bảng 7.** Dấu hiệu giúp nhận định trẻ trông khoẻ hay có vẻ bệnh từ cái nhìn ban đầu
+**Bảng 9.** Dấu hiệu giúp nhận định trẻ trông khoẻ hay có vẻ bệnh từ cái nhìn ban đầu
 
 | Quan sát | Trông khoẻ | Có vẻ bệnh |
 |---|---|---|
 | Màu da, môi, lưỡi | Màu bình thường | Tái, nổi bông, xám hoặc tím |
+| Mức độ tỉnh táo | Đang thức hoặc dễ đánh thức | Không thức hoặc đánh thức nhưng không tỉnh được |
 | Tương tác với người xung quanh | Đáp ứng bình thường, vui vẻ hoặc cười | Không đáp ứng với tương tác xã hội |
-| Mức độ tỉnh táo | Thức hoặc dễ đánh thức | Không thức hoặc đánh thức nhưng không tỉnh được |
 | Tiếng khóc | Khóc to bình thường hoặc không khóc | Khóc yếu, the thé hoặc liên tục |
 | Kiểu thở | Không thở rên, không rút lõm ngực | Thở rên, rút lõm ngực vừa hoặc nặng |
 
@@ -250,9 +301,9 @@ Các dấu hiệu ở cột "Có vẻ bệnh" đều là dấu hiệu đỏ củ
 
 ??? info "Thang quan sát Yale (*Yale Observation Scale*, YOS)"
 
-    Để đánh giá vẻ ngoài khách quan hơn, có thể dùng thang quan sát Yale (*Yale Observation Scale*, YOS), được xây dựng để nhận diện nhiễm khuẩn nặng (*serious bacterial infection*, SBI) ở trẻ sốt ≤ 2 tuổi. Thang gồm 6 đặc điểm, mỗi đặc điểm được chấm 1, 3 hoặc 5 điểm, tổng điểm từ 6 đến 30. Trẻ ≤ 10 điểm được xem là trông khoẻ, > 10 điểm là trông có vẻ bệnh (Molyneaux et al., 2022).
+    Để đánh giá vẻ ngoài khách quan hơn, có thể dùng thang quan sát Yale, được xây dựng để nhận diện nhiễm khuẩn nặng (*serious bacterial infection*, SBI) ở trẻ sốt ≤ 2 tuổi. Thang gồm 6 đặc điểm, mỗi đặc điểm được chấm 1, 3 hoặc 5 điểm, tổng điểm từ 6 đến 30. Trẻ ≤ 10 điểm được xem là trông khoẻ, > 10 điểm là trông có vẻ bệnh (Molyneaux et al., 2022).
 
-    **Bảng 8.** Thang quan sát Yale
+    **Bảng 10.** Thang quan sát Yale
 
     | Đặc điểm | 1 điểm (bình thường) | 3 điểm (suy giảm vừa) | 5 điểm (suy giảm nặng) |
     |---|---|---|---|
@@ -265,58 +316,15 @@ Các dấu hiệu ở cột "Có vẻ bệnh" đều là dấu hiệu đỏ củ
 
     <small>Nguồn: Nigrovic et al. (2017).</small>
 
-!!! warning "Trẻ trông khoẻ vẫn có thể bị bệnh nặng"
+??? warning "Trẻ trông khoẻ vẫn có thể bị bệnh nặng"
 
-    - Điểm Yale chỉ có giá trị khi rất cao. Ở nhũ nhi 2–6 tháng sốt, 40% trẻ ≥ 21 điểm (nhóm này rất ít trẻ) có nhiễm khuẩn nặng (chủ yếu nhiễm trùng tiểu), trong khi tỷ lệ này gần như không khác nhau giữa trẻ ≤ 10 điểm và trẻ 11–20 điểm (10,0% và 13,1%) (Hsiao et al., 2006). Ở nhũ nhi ≤ 60 ngày, điểm Yale > 10 chỉ phát hiện được 24% trẻ nhiễm khuẩn xâm lấn (Nigrovic et al., 2017). Vì vậy, thang Yale giúp nhận ra trẻ trông rất bệnh nhưng không dùng để loại trừ bệnh nặng (Hsiao et al., 2006).
-    - Nghiên cứu PROS (*Pediatric Research in Office Settings*) là một trong những nghiên cứu lớn nhất về nhũ nhi sốt, gồm 3066 trẻ ≤ 3 tháng được 573 bác sĩ nhi khám tại 219 phòng khám (Newman et al., 2002). Trong nghiên cứu này, chỉ 58% trẻ có nhiễm khuẩn huyết hoặc viêm màng não do vi khuẩn được đánh giá là trông có vẻ bệnh ở lần khám đầu tiên, nghĩa là gần một nửa số trẻ nhiễm khuẩn xâm lấn trông khoẻ khi đến khám (ACEP, 2016; Biondi & Byington, 2015; Dorney & Bachur, 2017).
-    - Đánh giá vẻ ngoài mang tính chủ quan và phụ thuộc kinh nghiệm. Ranh giới giữa trông khoẻ và trông có vẻ bệnh cũng không phải lúc nào cũng rõ. Khi được phép chọn thêm một mức "trung gian" (không xếp được là trông khoẻ hay trông có vẻ bệnh), cả bác sĩ nội trú năm cuối lẫn bác sĩ nhi có kinh nghiệm đều xếp khoảng một phần tư nhũ nhi sốt vào mức này. Việc phân biệt khó nhất ở trẻ chưa biết cười xã hội (*social smile*), vì trẻ chưa thể hiện được đáp ứng với giao tiếp, một thành phần chính của thang Yale (Pantell et al., 2021).
+    - Điểm Yale chỉ có giá trị khi rất cao. Ở nhũ nhi 2–6 tháng sốt, 40% trẻ ≥ 21 điểm có nhiễm khuẩn nặng, trong khi tỷ lệ này gần như không khác nhau giữa trẻ ≤ 10 điểm và trẻ 11–20 điểm (10,0% và 13,1%) (Hsiao et al., 2006). Ở nhũ nhi ≤ 60 ngày, điểm Yale > 10 chỉ phát hiện được 24% trẻ nhiễm khuẩn xâm lấn (Nigrovic et al., 2017). Vì vậy, thang Yale giúp nhận ra trẻ trông rất bệnh nhưng không dùng để loại trừ bệnh nặng (Hsiao et al., 2006).
+    - Nghiên cứu PROS (*Pediatric Research in Office Settings*) là một trong những nghiên cứu lớn nhất về nhũ nhi sốt, gồm 3066 trẻ ≤ 3 tháng được 573 bác sĩ nhi khám tại 219 phòng khám (Newman et al., 2002). Trong nghiên cứu này, chỉ 58% trẻ có du khuẩn huyết hoặc viêm màng não do vi khuẩn được đánh giá là trông có vẻ bệnh ở lần khám đầu tiên, nghĩa là gần một nửa số trẻ nhiễm khuẩn xâm lấn trông khoẻ khi đến khám (ACEP, 2016; Biondi & Byington, 2015; Dorney & Bachur, 2017).
+
 
 ## Bước 3: Nguy cơ bệnh nặng ở mức nào?
 
-Bước này gồm hỏi bệnh sử, khám toàn thân và đo sinh hiệu, sau đó đối chiếu với hệ thống đèn giao thông để xếp nhóm nguy cơ. Mọi trẻ sốt cần được đo và ghi lại nhiệt độ, nhịp tim, nhịp thở và CRT. Huyết áp được đo khi nhịp tim hoặc CRT bất thường (NICE, 2019). Thông tin thu được ở bước này cũng được dùng lại ở Bước 5 để tìm nguyên nhân.
-
-### Khai thác bệnh sử
-
-<!-- LĐ-47 -->
-
-**Bảng 9.** Nội dung cần hỏi khi khai thác bệnh sử trẻ sốt
-
-| Nội dung | Cần hỏi | Ý nghĩa |
-|---|---|---|
-| Thời gian sốt | Sốt từ khi nào, đã kéo dài bao nhiêu ngày | Sốt ≥ 5 ngày cần nghĩ đến bệnh Kawasaki (NICE, 2019). Sốt > 7 ngày thuộc nhóm sốt kéo dài (WHO, 2013). Không dùng thời gian sốt đơn thuần để dự đoán bệnh nặng (NICE, 2019) |
-| Mức sốt và cách đo | Nhiệt độ cao nhất, đo ở vị trí nào, bằng dụng cụ gì, hay chỉ do cha mẹ sờ thấy nóng | Cảm nhận sốt của cha mẹ cần được xem là có giá trị. Trẻ dưới 3 tháng có nhiệt độ ≥ 38°C thuộc nhóm nguy cơ cao (NICE, 2019) |
-| Đáp ứng với thuốc hạ sốt | Nhiệt độ có giảm sau thuốc hạ sốt không | Không dùng để phân biệt bệnh nặng với bệnh nhẹ (NICE, 2019) |
-| Triệu chứng đi kèm | Phát ban, cổ cứng hoặc đau cổ, đau đầu, co giật, tiểu đau, đau tai (WHO, 2013), đau hoặc không dùng một chi (NICE, 2019) | Gợi ý ổ nhiễm |
-| Dấu hiệu Kawasaki từ khi sốt | Mắt đỏ, môi đỏ hoặc nứt, phù đỏ bàn tay bàn chân, phát ban, nổi hạch cổ | Các dấu hiệu có thể đã hết lúc khám nên cần hỏi lại từ khi bắt đầu sốt (NICE, 2019) |
-| Dịch tễ | Nơi sống, đi lại gần đây (vùng có sốt rét, nước ngoài), tiếp xúc người mắc bệnh nhiễm trùng | Gợi ý bệnh lưu hành theo vùng và bệnh nhập cảnh (NICE, 2019; WHO, 2013) |
-| Tiêm chủng | Đã tiêm đủ theo lịch chưa, mới tiêm vắc xin gần đây không | Tiêm chủng không đầy đủ liên quan với nhiễm khuẩn nặng (Pathak et al., 2020). Một số vắc xin có thể gây sốt ở trẻ dưới 3 tháng (NICE, 2019) |
-| Bệnh nền | Bệnh mạn tính, suy giảm miễn dịch | Tiền sử bệnh mạn tính liên quan với nhiễm khuẩn nặng trong phân tích hai biến ở trẻ nhập viện vì sốt; nghiên cứu này không gồm trẻ suy giảm miễn dịch (Pathak et al., 2020) |
-| Thuốc mới dùng | Thuốc dùng trong thời gian gần đây, nhất là khi trẻ sốt kèm ban | Phân biệt ban do thuốc (Muzumdar et al., 2019) |
-
-### Khám lâm sàng tìm ổ nhiễm
-
-<!-- LĐ-48, LĐ-49 -->
-Trẻ cần được cởi hết quần áo và khám toàn thân theo trình tự trước khi kết luận sốt không rõ ổ (WHO, 2013). Khi khám, cần tìm nguồn gây sốt và đối chiếu với các dấu hiệu gợi ý bệnh đặc hiệu (NICE, 2019).
-
-**Bảng 10.** Dấu hiệu cần tìm khi khám trẻ sốt và gợi ý chẩn đoán
-
-| Vùng khám | Dấu hiệu cần tìm | Gợi ý |
-|---|---|---|
-| Toàn thân | Li bì hoặc rối loạn ý thức, xanh tái, tím, hạch to | Bệnh nặng, nhiễm trùng toàn thân (WHO, 2013) |
-| Da | Ban không mất khi ấn, nhất là khi trẻ trông có vẻ bệnh, ban > 2 mm (ban xuất huyết), CRT ≥ 3 giây hoặc cổ cứng | Nhiễm não mô cầu (NICE, 2019) |
-| | Ban xuất huyết, chấm xuất huyết | Nhiễm não mô cầu, sốt xuất huyết Dengue (WHO, 2013) |
-| | Ban dát sẩn | Sởi, nhiễm virus khác (WHO, 2013) |
-| | Mụn mủ, vùng da đỏ, nóng, sưng, đau | Nhiễm tụ cầu (WHO, 2013) |
-| Thần kinh | Cổ cứng, thóp phồng, giảm ý thức, trạng thái động kinh | Viêm màng não do vi khuẩn. Các dấu hiệu kinh điển thường không có ở nhũ nhi (NICE, 2019) |
-| | Dấu thần kinh khu trú, co giật cục bộ, giảm ý thức | Viêm não do HSV (NICE, 2019) |
-| Mắt, miệng | Kết mạc đỏ hai bên không xuất tiết, môi đỏ nứt, lưỡi dâu, niêm mạc miệng họng đỏ | Bệnh Kawasaki (NICE, 2019) |
-| Tai | Chảy mủ tai, màng nhĩ đỏ và mất di động, sưng đau vùng xương chũm | Viêm tai giữa, viêm xương chũm (WHO, 2013) |
-| Hô hấp | Thở nhanh (> 60 lần/phút ở trẻ 0–5 tháng, > 50 lần/phút ở trẻ 6–12 tháng, > 40 lần/phút ở trẻ trên 12 tháng), ran nổ, phập phồng cánh mũi, rút lõm ngực, tím, SpO2 ≤ 95% khi thở khí trời | Viêm phổi (NICE, 2019) |
-| Bụng | Lách to, gan to | Lách to gợi ý sốt rét (WHO, 2013) |
-| Chi và khớp | Sưng chi hoặc khớp, không dùng một chi, không chịu lực lên chân | Viêm khớp nhiễm khuẩn, viêm xương tuỷ (NICE, 2019) |
-| | Phù đỏ bàn tay, bàn chân | Bệnh Kawasaki (NICE, 2019) |
-
-Việc không có dấu hiệu khu trú không loại trừ được nhiễm trùng tiểu. Nhiễm trùng tiểu cần được nghĩ đến ở mọi trẻ dưới 5 tuổi bị sốt (NICE, 2019).
+Bước này gồm hỏi bệnh sử, khám toàn thân và đo sinh hiệu, sau đó đối chiếu với hệ thống đèn giao thông để xếp nhóm nguy cơ. Mọi trẻ sốt cần được đo và ghi lại nhiệt độ, nhịp tim, nhịp thở và CRT. Huyết áp được đo khi nhịp tim hoặc CRT bất thường (NICE, 2019).
 
 ### Phân độ theo hệ thống đèn giao thông của NICE
 
@@ -337,9 +345,6 @@ Việc không có dấu hiệu khu trú không loại trừ được nhiễm tr�
 
 Trẻ dưới 3 tháng có nhiệt độ ≥ 38°C luôn thuộc nhóm đỏ, kể cả khi trông khoẻ. Cần lưu ý một số vắc xin có thể gây sốt ở lứa tuổi này (NICE, 2019).
 
-### Hạn chế của hệ thống đèn giao thông
-
-Trẻ thuộc nhóm xanh vẫn có thể bị nhiễm khuẩn nặng. Trong một nghiên cứu trên 15 781 lượt trẻ dưới 5 tuổi bị sốt tại một khoa cấp cứu nhi ở Úc, khi gộp nhóm vàng và nhóm đỏ, hệ thống này có độ nhạy 85,8% và độ đặc hiệu 28,5% trong phát hiện nhiễm khuẩn nặng. Nghĩa là khoảng 14% trẻ nhiễm khuẩn nặng bị xếp vào nhóm xanh, và 68,8% số trẻ này bị nhiễm trùng tiểu. Khi thêm xét nghiệm nước tiểu, độ nhạy tăng lên 92,1% và độ đặc hiệu giảm còn 22,3% (De et al., 2013). Vì vậy, trẻ nhóm xanh sốt không rõ ổ vẫn cần được xét nghiệm nước tiểu và cha mẹ cần được dặn dò dấu hiệu phải đưa trẻ đi khám lại.
 
 ## Bước 4: Cần xét nghiệm và xử trí gì?
 
@@ -348,7 +353,7 @@ Mức xét nghiệm và xử trí được quyết định theo tuổi và nhóm
 ### Trẻ dưới 3 tháng
 
 <!-- LĐ-99, LĐ-100 -->
-Mọi trẻ sốt dưới 3 tháng cần được theo dõi nhiệt độ, nhịp tim, nhịp thở và làm các xét nghiệm sau, kể cả khi trông khoẻ (Davis, 2013; NICE, 2019; Richardson & Lakhanpaul, 2008):
+Mọi trẻ sốt dưới 3 tháng cần được theo dõi trạng thái ý thức, nhiệt độ, nhịp tim, nhịp thở và làm các xét nghiệm sau, kể cả khi trông khoẻ (Davis, 2013; NICE, 2019; Richardson & Lakhanpaul, 2008):
 
 - Công thức máu, cấy máu và CRP.
 - Xét nghiệm nước tiểu tìm nhiễm trùng tiểu.
@@ -370,36 +375,10 @@ Chọc dò thắt lưng và kháng sinh đường tiêm được chỉ định t
 
 Chọc dò thắt lưng được thực hiện khi không có chống chỉ định, không được trì hoãn và nên làm trước khi dùng kháng sinh nếu có thể. Kháng sinh gồm một cephalosporin thế hệ 3, ví dụ cefotaxime hoặc ceftriaxone, kèm một kháng sinh có tác dụng với *Listeria*, ví dụ ampicillin hoặc amoxicillin (NICE, 2019). Kháng sinh đồ địa phương nên được dùng để hướng dẫn lựa chọn nếu có.
 
-Số lượng bạch cầu có giá trị dự báo nhiễm khuẩn hạn chế, nên bạch cầu bình thường không loại trừ được nhiễm khuẩn nặng (Bảng 15). Khi làm được procalcitonin (PCT) và trẻ đủ điều kiện áp dụng, có thể tham khảo thêm hướng dẫn của Viện Hàn lâm Nhi khoa Hoa Kỳ (*American Academy of Pediatrics*, AAP) ở phần Đọc thêm cuối bài.
-
-#### Nhũ nhi có vẻ bệnh
-
-<!-- LĐ-128 -->
-Nhũ nhi trông có vẻ bệnh cần được đánh giá đầy đủ, thường gồm chọc dò thắt lưng, nhập viện và kháng sinh đường tiêm, kể cả khi không sốt (Perlman, 2024). Trẻ có dấu hiệu nguy hiểm cần được xử trí cấp cứu song song (WHO, 2013):
-
-- Thông đường thở. Thở oxy khi tím, suy hô hấp nặng hoặc SpO2 ≤ 90%. Bóp bóng khi ngừng thở hoặc thở chậm.
-- Đặt đường truyền và dùng kháng sinh. Khi có thể, chọc dò thắt lưng và cấy máu trước khi dùng kháng sinh.
-- Kiểm tra đường huyết. Tiêm glucose 10% 2 mL/kg khi glucose < 2,2 mmol/L.
-- Nhập viện.
-
-#### Kháng sinh khi nghi viêm màng não ở nhũ nhi nhỏ
-
-Theo WHO (2013), kháng sinh đầu tay là ampicillin kèm gentamicin trong 3 tuần. Phác đồ thay thế là cephalosporin thế hệ 3 kèm gentamicin trong 3 tuần, với ceftriaxone 50 mg/kg mỗi 12 giờ ở trẻ dưới 7 ngày tuổi và 75 mg/kg sau 1 tuần tuổi, có thể dùng cefotaxime thay ceftriaxone.
-
-??? info "Dịch não tuỷ"
-
-    <!-- LĐ-123 -->
-    Bạch cầu và protein dịch não tuỷ bình thường ở nhũ nhi cao hơn trẻ lớn và giảm dần theo tuần tuổi, nên cần được đối chiếu theo tuổi. Ở nhũ nhi sốt không nhiễm trùng, trung vị bạch cầu dịch não tuỷ là 5,0/mm³ (khoảng 0–18) ở trẻ 1–28 ngày và 3,0/mm³ (khoảng 0–8,5) ở trẻ 29–60 ngày. Trung vị protein là 73,0 mg/dL và 54,0 mg/dL ở hai nhóm tuổi tương ứng. Số bạch cầu dịch não tuỷ có thể được diễn giải theo giá trị đo được, không cần hiệu chỉnh, khi hồng cầu không vượt quá 10 000/mm³ (Pantell et al., 2021). Số bạch cầu trung bình trong dịch não tuỷ giảm từ 8,63/mm³ ở tuần đầu xuống 2,22/mm³ ở tuần thứ 8, protein giảm tương tự, còn glucose không thay đổi theo tuổi (Chadwick et al., 2011).
-
 ### Trẻ từ 3 tháng đến dưới 5 tuổi
 
 <!-- LĐ-131 -->
-So với nhũ nhi ≤ 90 ngày, trẻ từ 3 tháng tuổi trở lên có hệ miễn dịch trưởng thành hơn, ít gặp tác nhân có độc lực cao và dễ đánh giá trên lâm sàng hơn (Ishimine, 2006). Sau khi có vắc xin *Haemophilus influenzae* týp b (Hib) và vắc xin phế cầu liên hợp, nhiễm khuẩn huyết ẩn (*occult bacteremia*) ở nhóm tuổi này đã trở nên hiếm và nhiễm trùng tiểu là nhiễm khuẩn chủ yếu cần lưu ý ở trẻ đã tiêm chủng (Cioffredi & Jhaveri, 2016). Vì vậy, xét nghiệm không được làm cho mọi trẻ như ở nhũ nhi nhỏ, mà chỉ làm khi kết quả có thể làm thay đổi xử trí, dựa theo mức nguy cơ của hệ thống đèn giao thông (NICE, 2019).
-
-??? info "Tác động của vắc xin"
-
-    <!-- LĐ-135, LĐ-136 -->
-    Nhiễm khuẩn huyết ẩn là tình trạng có vi khuẩn trong máu ở trẻ sốt trông khoẻ, không có ổ nhiễm rõ. Sau khi có vắc xin Hib và vắc xin phế cầu liên hợp, tỷ lệ này chỉ còn 0,004–2% tuỳ nghiên cứu (ACEP, 2016). Ở trẻ trông khoẻ 3–36 tháng, một nghiên cứu ghi nhận nhiễm khuẩn huyết ẩn chiếm 0,34% (Bressan et al., 2012). Một nghiên cứu khác ghi nhận tỷ lệ này giảm từ 0,3% xuống 0,17% sau khi đưa vắc xin phế cầu liên hợp vào chương trình tiêm chủng (Ribitzky-Eisner et al., 2016). Vì vậy, trẻ trông khoẻ đã tiêm chủng đầy đủ không cần xét nghiệm thường quy để tìm nhiễm khuẩn huyết ẩn và có thể được theo dõi ngoại trú (Bressan et al., 2012; Trainor & Stamos, 2011).
+So với nhũ nhi ≤ 90 ngày, trẻ từ 3 tháng tuổi trở lên có hệ miễn dịch trưởng thành hơn, ít gặp tác nhân có độc lực cao và dễ đánh giá trên lâm sàng hơn (Ishimine, 2006). Sau khi có vắc xin *Haemophilus influenzae* týp b (Hib) và vắc xin phế cầu liên hợp, du khuẩn huyết ẩn (*occult bacteremia*) ở nhóm tuổi này đã trở nên hiếm và nhiễm trùng tiểu là nhiễm khuẩn chủ yếu cần lưu ý ở trẻ đã tiêm chủng (Cioffredi & Jhaveri, 2016). Vì vậy, xét nghiệm không được làm cho mọi trẻ như ở nhũ nhi nhỏ, mà chỉ làm khi kết quả có thể làm thay đổi xử trí, dựa theo mức nguy cơ của hệ thống đèn giao thông (NICE, 2019).
 
 <!-- LĐ-132, LĐ-133, LĐ-134 -->
 Mức xét nghiệm tăng theo mức nguy cơ trong hệ thống đèn giao thông (Davis, 2013; NICE, 2019; Richardson & Lakhanpaul, 2008):
@@ -408,7 +387,7 @@ Mức xét nghiệm tăng theo mức nguy cơ trong hệ thống đèn giao thô
 
 | Mức nguy cơ | Xét nghiệm | Cân nhắc thêm |
 |---|---|---|
-| Đỏ (≥ 1 dấu hiệu đỏ) | Công thức máu, CRP, xét nghiệm nước tiểu, cấy máu | Chọc dò thắt lưng ở mọi lứa tuổi nếu không có chống chỉ định, X-quang ngực bất kể nhiệt độ và bạch cầu, điện giải đồ và khí máu |
+| Đỏ (≥ 1 dấu hiệu đỏ) | Công thức máu, CRP, xét nghiệm nước tiểu, cấy máu | Chọc dò thắt lưng ở mọi lứa tuổi nếu không có chống chỉ định, X-quang ngực bất kể nhiệt độ và số lượng bạch cầu, điện giải đồ và khí máu |
 | Vàng (≥ 1 dấu hiệu vàng) | Công thức máu, CRP, xét nghiệm nước tiểu, cấy máu; trừ khi bác sĩ nhi có kinh nghiệm đánh giá là không cần | Chọc dò thắt lưng ở trẻ dưới 1 tuổi. X-quang ngực khi sốt > 39°C và bạch cầu > 20 × 10⁹/L (20 000/mm³) |
 | Xanh | Xét nghiệm nước tiểu và đánh giá dấu hiệu viêm phổi | Không làm thường quy xét nghiệm máu và X-quang ngực |
 
@@ -419,21 +398,19 @@ Xử trí tiếp theo dựa trên nhóm nguy cơ và kết quả xét nghiệm (
 - **Nhóm vàng hoặc đỏ, không nhập viện và chưa có chẩn đoán:** cha mẹ phải được dặn dò các dấu hiệu cảnh báo, hoặc trẻ được hẹn khám lại vào thời điểm cụ thể.
 - **Kháng sinh:** khi nghi nhiễm khuẩn nặng cần điều trị ngay, dùng cephalosporin thế hệ 3 trong khi chờ kết quả cấy.
 
-Ngoài tình trạng lâm sàng, quyết định nhập viện còn dựa vào hoàn cảnh gia đình, bệnh kèm theo, tiếp xúc với người mắc bệnh nhiễm trùng nặng, và việc trẻ bệnh lâu hơn dự kiến mà chưa rõ nguyên nhân (NICE, 2019).
-
 ### Nhiễm trùng tiểu
 
-Nhiễm trùng tiểu cần được nghĩ đến ở mọi trẻ dưới 5 tuổi bị sốt. Trẻ sốt không rõ ổ được xét nghiệm nước tiểu ở cả ba nhóm xanh, vàng và đỏ (NICE, 2019). Ở trẻ 2 tháng–2 tuổi sốt không tìm thấy ổ nhiễm khi hỏi bệnh và khám, khoảng 5% có nhiễm trùng tiểu (Subcommittee on Urinary Tract Infection et al., 2011). Không có một đặc điểm lâm sàng đơn lẻ nào loại trừ được nhiễm trùng tiểu (ACEP, 2016).
+Nhiễm trùng tiểu cần được nghĩ đến ở mọi trẻ dưới 5 tuổi bị sốt. Trẻ sốt không rõ ổ được xét nghiệm nước tiểu ở cả ba nhóm xanh, vàng và đỏ (NICE, 2019). Ở trẻ 2 tháng–2 tuổi sốt không tìm thấy ổ nhiễm khi hỏi bệnh và khám, có khoảng 5% mắc nhiễm trùng tiểu (Subcommittee on Urinary Tract Infection et al., 2011). Không có một đặc điểm lâm sàng đơn lẻ nào loại trừ được nhiễm trùng tiểu (ACEP, 2016).
 
 Nhiễm trùng tiểu được chẩn đoán sơ bộ khi có esterase bạch cầu, nitrit, bạch cầu niệu hoặc nhuộm Gram dương tính. Cần cấy nước tiểu trước khi bắt đầu kháng sinh (ACEP, 2016).
 
 ??? info "Tổng phân tích và cấy nước tiểu"
 
     <!-- LĐ-107 -->
-    Tổng phân tích nước tiểu là xét nghiệm bắt buộc ở nhũ nhi sốt vì nhiễm trùng tiểu là nhiễm khuẩn thường gặp nhất, chiếm khoảng 10% nhũ nhi sốt (Pantell et al., 2021). Tỷ lệ này là 15,4% ở trẻ sơ sinh sốt (Bonadio & Maida, 2014) và cao hơn ở bé trai chưa cắt bao quy đầu (Pantell et al., 2018). Nhiễm trùng tiểu cũng là ổ nhiễm thường gặp nhất ở trẻ nhiễm khuẩn huyết, chiếm 42,9% trường hợp (Powell et al., 2018).
+    Tổng phân tích nước tiểu là xét nghiệm bắt buộc ở nhũ nhi sốt vì nhiễm trùng tiểu là nhiễm khuẩn thường gặp nhất, chiếm khoảng 10% nhũ nhi sốt (Pantell et al., 2021). Tỷ lệ này là 15,4% ở trẻ sơ sinh sốt (Bonadio & Maida, 2014) và cao hơn ở bé trai chưa cắt bao quy đầu (Pantell et al., 2018). Nhiễm trùng tiểu cũng là ổ nhiễm thường gặp nhất ở trẻ du khuẩn huyết, chiếm 42,9% trường hợp (Powell et al., 2018).
 
     <!-- LĐ-108 -->
-    Tổng phân tích nước tiểu được xem là dương tính khi có bất kỳ mức esterase bạch cầu (*leukocyte esterase*) nào trên que nhúng, > 5 bạch cầu/vi trường ở nước tiểu ly tâm hoặc > 10 bạch cầu/mm³ ở nước tiểu không ly tâm. Esterase bạch cầu dương tính ở 94% nhũ nhi sốt có nhiễm trùng tiểu (Pantell et al., 2021). 
+    Tổng phân tích nước tiểu được xem là dương tính khi có bất kỳ mức esterase bạch cầu (*leukocyte esterase*) nào trên que nhúng, > 5 bạch cầu/vi trường ở nước tiểu ly tâm hoặc > 10 bạch cầu/mm³ ở nước tiểu không ly tâm. Esterase bạch cầu dương tính ở 94% nhũ nhi sốt có nhiễm trùng tiểu (Pantell et al., 2021).
 
     Esterase bạch cầu và nitrit có vai trò khác nhau. Nitrit chỉ xuất hiện khi vi khuẩn, chủ yếu là trực khuẩn Gram âm đường ruột, chuyển nitrat từ thức ăn thành nitrit, và quá trình này cần khoảng 4 giờ nước tiểu nằm trong bàng quang. Trẻ nhỏ, nhất là nhũ nhi, đi tiểu thường xuyên nên nitrit thường âm tính dù có nhiễm trùng tiểu. Ngoài ra, không phải tác nhân gây nhiễm trùng tiểu nào cũng chuyển được nitrat thành nitrit. Vì vậy, nitrit âm tính hầu như không giúp loại trừ nhiễm trùng tiểu, nhưng nitrit dương tính có giá trị gợi ý mạnh vì rất ít dương tính giả (Subcommittee on Urinary Tract Infection et al., 2011).
 
@@ -449,12 +426,12 @@ Nhiễm trùng tiểu được chẩn đoán sơ bộ khi có esterase bạch c�
 
     Như vậy, esterase bạch cầu nhạy hơn nên được dùng với mục đích sàng lọc, còn nitrit đặc hiệu hơn nên khi dương tính có giá trị gợi ý mạnh nhiễm trùng tiểu. Kết hợp cả hai xét nghiệm cho độ nhạy cao nhất. Chẩn đoán nhiễm trùng tiểu vẫn cần cấy nước tiểu (Subcommittee on Urinary Tract Infection et al., 2011).
 
-    Tổng phân tích nước tiểu rất nhạy với nhiễm trùng tiểu kèm nhiễm khuẩn huyết. Theo số liệu mà Chang et al. (2020) trích lại từ nghiên cứu khác, esterase bạch cầu hoặc tiểu mủ có độ nhạy 99,5% trong trường hợp này. Trong một nghiên cứu hồi cứu ở nhũ nhi sốt 0–89 ngày tuổi, không có trẻ nào với kết quả que nhúng bình thường bị nhiễm khuẩn huyết hoặc viêm màng não (Bonsu & Harper, 2007). 
+    Tổng phân tích nước tiểu rất nhạy với nhiễm trùng tiểu kèm du khuẩn huyết. Theo số liệu mà Chang et al. (2020) trích lại từ nghiên cứu khác, esterase bạch cầu hoặc tiểu mủ có độ nhạy 99,5% trong trường hợp này. Trong một nghiên cứu hồi cứu ở nhũ nhi sốt 0–89 ngày tuổi, không có trẻ nào với kết quả que nhúng bình thường bị du khuẩn huyết hoặc viêm màng não (Bonsu & Harper, 2007).
 
 ### Chỉ định chụp X-quang ngực
 
 <!-- LĐ-151 -->
-Ở trẻ sốt không rõ ổ, X-quang ngực không được chụp thường quy mà chỉ chụp khi có các yếu tố sau:
+Ở trẻ sốt không rõ ổ nhiễm, X-quang ngực không được chụp thường quy mà chỉ chụp khi có các yếu tố sau:
 
 **Nên cân nhắc chụp X-quang ngực khi:**
 
@@ -471,15 +448,15 @@ Nhiễm trùng tiểu được chẩn đoán sơ bộ khi có esterase bạch c�
 ### Lưu ý khi diễn giải xét nghiệm máu
 
 <!-- LĐ-137, LĐ-138, LĐ-139 -->
-Trong bảng dưới đây, SBI (nhiễm khuẩn nặng) là nhóm rộng, luôn gồm nhiễm trùng tiểu, nhiễm khuẩn huyết và viêm màng não do vi khuẩn, và tuỳ nghiên cứu có thể gộp thêm viêm phổi hoặc các nhiễm khuẩn khác. IBI (nhiễm khuẩn xâm lấn) là một phần của SBI, chỉ gồm nhiễm khuẩn huyết và viêm màng não do vi khuẩn. Cùng một xét nghiệm có thể cho độ nhạy và độ đặc hiệu khác nhau tuỳ kết cục được dự đoán là SBI hay IBI.
+Trong bảng dưới đây, nhiễm khuẩn nặng (*serious bacterial infection*, SBI) là nhóm rộng, luôn gồm nhiễm trùng tiểu, du khuẩn huyết và viêm màng não do vi khuẩn, và tuỳ nghiên cứu có thể gộp thêm viêm phổi hoặc các nhiễm khuẩn khác. Nhiễm khuẩn xâm lấn (*invasive bacterial infection*, IBI) là một phần của SBI, chỉ gồm du khuẩn huyết và viêm màng não do vi khuẩn. Cùng một xét nghiệm có thể cho độ nhạy và độ đặc hiệu khác nhau tuỳ kết cục được dự đoán là SBI hay IBI.
 
-**Bảng 15.** Giá trị của CRP, procalcitonin, bạch cầu và số lượng bạch cầu trung tính tuyệt đối (*absolute neutrophil count*, ANC) trong dự đoán nhiễm khuẩn nặng và nhiễm khuẩn xâm lấn
+**Bảng 15.** Giá trị của CRP, procalcitonin (PCT), bạch cầu và số lượng bạch cầu trung tính tuyệt đối (*absolute neutrophil count*, ANC) trong dự đoán nhiễm khuẩn nặng và nhiễm khuẩn xâm lấn
 
 | Xét nghiệm | Ngưỡng cắt, độ nhạy, độ đặc hiệu | Lưu ý và hành động lâm sàng |
 |---|---|---|
-| CRP | Với SBI, ở trẻ 1 tháng–16 tuổi (Nijman et al., 2014):<br>• ≥ 20 mg/L: độ nhạy 76%, độ đặc hiệu 63%<br>• ≥ 40 mg/L: độ nhạy 58%, độ đặc hiệu 81%<br>• ≥ 100 mg/L: độ nhạy 34%, độ đặc hiệu 96%<br><br>Với IBI, ở trẻ 1–36 tháng: > 27,5 mg/L có độ nhạy 78%, độ đặc hiệu 75% (Fernández López et al., 2003) | CRP < 20 mg/L làm giảm khả năng nhiễm khuẩn nhưng không loại trừ được, còn CRP ≥ 100 mg/L gợi ý mạnh SBI. Khi CRP < 20 mg/L hoặc ≥ 100 mg/L, làm thêm PCT không làm thay đổi đánh giá nguy cơ, nên chỉ cần một trong hai xét nghiệm (Nijman et al., 2014).<br><br>CRP tăng chậm sau khởi phát sốt, nên cần diễn giải theo thời gian sốt. Ngưỡng tối ưu gợi ý nhiễm khuẩn là 60 mg/L khi sốt > 12–24 giờ, 107 mg/L khi sốt > 24–48 giờ và 126 mg/L khi sốt > 48 giờ. Cùng mức CRP 20 mg/L, nguy cơ nhiễm khuẩn là 10% nếu đo lúc 24 giờ sốt, nhưng chỉ 2% nếu đo sau 24 giờ (Segal et al., 2014) |
-| Procalcitonin (PCT) | Với SBI, ở trẻ 1 tháng–16 tuổi (Nijman et al., 2014):<br>• ≥ 0,5 ng/mL: độ nhạy 60%, độ đặc hiệu 78%<br>• ≥ 2,0 ng/mL: độ nhạy 33%, độ đặc hiệu 94%<br><br>Với IBI, ở trẻ 1–36 tháng: > 0,59 ng/mL có độ nhạy 91%, độ đặc hiệu 94% (Fernández López et al., 2003) | PCT phát hiện IBI tốt hơn CRP, kể cả ở trẻ sốt dưới 12 giờ (Fernández López et al., 2003). Với SBI nói chung, PCT có giá trị tương đương CRP, nên không cần làm đồng thời cả hai một cách thường quy (Nijman et al., 2018). Hướng dẫn quốc gia của Anh chưa ủng hộ dùng PCT thường quy (Robinson & De, 2018) |
-| Bạch cầu và ANC | Ngưỡng truyền thống gợi ý nhiễm khuẩn: bạch cầu < 5000 hoặc > 15 000/mm³, bạch cầu đũa > 1500/mm³, ANC < 1500 hoặc > 10 000/mm³ (Reddy & Bansal, 2017)<br><br>Với SBI, bạch cầu ≥ 23 600/mm³ chỉ có độ nhạy 55%, độ đặc hiệu 55% (Shah et al., 2005) | Không dùng bạch cầu đơn thuần để quyết định xử trí. Bạch cầu không dự báo được nhiễm khuẩn huyết ẩn (Berezin & Iazzetti, 2006). ANC có giá trị dự đoán nhiễm khuẩn huyết, còn bạch cầu thì không (Yilmaz et al., 2008).<br><br>**Bạch cầu rất cao (≥ 25 000/mm³):** hai nghiên cứu bệnh – chứng so sánh trẻ sốt có bạch cầu rất cao với trẻ tăng bạch cầu vừa (15 000–24 999/mm³) cho kết quả khác nhau:<br>• Ở trẻ 3–36 tháng, SBI gặp ở 39% trẻ bạch cầu rất cao so với 15,4% trẻ tăng bạch cầu vừa. Khác biệt chủ yếu do viêm phổi thuỳ hoặc phân thuỳ (28% so với 9,2%) (Brauner et al., 2010).<br>• Ở trẻ 2–24 tháng, tỷ lệ SBI không khác nhau (25% so với 17%) (Shah et al., 2005).<br><br>Vì nguy cơ tăng chủ yếu do viêm phổi, trẻ có bạch cầu rất cao nên được đánh giá để tìm viêm phổi. NICE khuyến cáo chụp X-quang ngực ở trẻ có dấu hiệu vàng, sốt > 39°C và bạch cầu > 20 × 10⁹/L (20 000/mm³) (NICE, 2019) |
+| CRP | Với SBI, ở trẻ 1 tháng–16 tuổi (Nijman et al., 2014):<br>• ≥ 20 mg/L: độ nhạy 76%, độ đặc hiệu 63%<br>• ≥ 40 mg/L: độ nhạy 58%, độ đặc hiệu 81%<br>• ≥ 100 mg/L: độ nhạy 34%, độ đặc hiệu 96%<br><br>Với IBI, ở trẻ 1–36 tháng: > 27,5 mg/L có độ nhạy 78%, độ đặc hiệu 75% (Fernández Lopez et al., 2003) | CRP < 20 mg/L làm giảm khả năng nhiễm khuẩn nhưng không loại trừ được, còn CRP ≥ 100 mg/L gợi ý mạnh SBI. Khi CRP < 20 mg/L hoặc ≥ 100 mg/L, làm thêm PCT không làm thay đổi đánh giá nguy cơ, nên chỉ cần một trong hai xét nghiệm (Nijman et al., 2014).<br><br>CRP tăng chậm sau khởi phát sốt, nên cần diễn giải theo thời gian sốt. Ngưỡng tối ưu gợi ý nhiễm khuẩn là 60 mg/L khi sốt > 12–24 giờ, 107 mg/L khi sốt > 24–48 giờ và 126 mg/L khi sốt > 48 giờ. Cùng mức CRP 20 mg/L, nguy cơ nhiễm khuẩn là 10% nếu đo lúc 24 giờ sốt, nhưng chỉ 2% nếu đo sau 24 giờ (Segal et al., 2014) |
+| PCT | Với SBI, ở trẻ 1 tháng–16 tuổi (Nijman et al., 2014):<br>• ≥ 0,5 ng/mL: độ nhạy 60%, độ đặc hiệu 78%<br>• ≥ 2,0 ng/mL: độ nhạy 33%, độ đặc hiệu 94%<br><br>Với IBI, ở trẻ 1–36 tháng: > 0,59 ng/mL có độ nhạy 91%, độ đặc hiệu 94% (Fernández Lopez et al., 2003) | PCT phát hiện IBI tốt hơn CRP, kể cả ở trẻ sốt dưới 12 giờ (Fernández Lopez et al., 2003). Với SBI nói chung, PCT có giá trị tương đương CRP, nên không cần làm đồng thời cả hai một cách thường quy (Nijman et al., 2018). Hướng dẫn quốc gia của Anh chưa ủng hộ dùng PCT thường quy (Robinson & De, 2018) |
+| Bạch cầu và ANC | Ngưỡng truyền thống gợi ý nhiễm khuẩn: bạch cầu < 5000 hoặc > 15 000/mm³, bạch cầu đũa > 1500/mm³, ANC < 1500 hoặc > 10 000/mm³ (Reddy & Bansal, 2017)<br><br>Với SBI, bạch cầu ≥ 23 600/mm³ chỉ có độ nhạy 55%, độ đặc hiệu 55% (Shah et al., 2005) | Không dùng bạch cầu đơn thuần để quyết định xử trí. Bạch cầu không dự báo được du khuẩn huyết ẩn (Berezin & Iazzetti, 2006). ANC có giá trị dự đoán du khuẩn huyết, còn bạch cầu thì không (Yilmaz et al., 2008).<br><br>**Bạch cầu rất cao (≥ 25 000/mm³):** hai nghiên cứu bệnh – chứng so sánh trẻ sốt có bạch cầu rất cao với trẻ tăng bạch cầu vừa (15 000–24 999/mm³) cho kết quả khác nhau:<br>• Ở trẻ 3–36 tháng, SBI gặp ở 39% trẻ bạch cầu rất cao so với 15,4% trẻ tăng bạch cầu vừa. Khác biệt chủ yếu do viêm phổi thuỳ hoặc phân thuỳ (28% so với 9,2%) (Brauner et al., 2010).<br>• Ở trẻ 2–24 tháng, tỷ lệ SBI không khác nhau (25% so với 17%) (Shah et al., 2005).<br><br>Vì nguy cơ tăng chủ yếu do viêm phổi, trẻ có bạch cầu rất cao nên được đánh giá để tìm viêm phổi. NICE khuyến cáo chụp X-quang ngực ở trẻ có dấu hiệu vàng, sốt > 39°C và bạch cầu > 20 × 10⁹/L (20 000/mm³) (NICE, 2019) |
 
 ## Bước 5: Nguyên nhân gây sốt là gì?
 
@@ -491,12 +468,55 @@ Sau khi trẻ đã được xử trí ban đầu, thông tin từ bệnh sử, k
 - Sốt kèm phát ban.
 - Sốt kéo dài trên 7 ngày.
 
+### Khai thác bệnh sử
+
+<!-- LĐ-47 -->
+
+**Bảng 16.** Nội dung cần hỏi khi khai thác bệnh sử trẻ sốt
+
+| Nội dung | Cần hỏi | Ý nghĩa |
+|---|---|---|
+| Thời gian sốt | Sốt từ khi nào, đã kéo dài bao nhiêu ngày | Sốt ≥ 5 ngày cần nghĩ đến bệnh Kawasaki (NICE, 2019). Sốt > 7 ngày thuộc nhóm sốt kéo dài (WHO, 2013). Không dùng thời gian sốt đơn thuần để dự đoán bệnh nặng (NICE, 2019) |
+| Mức sốt và cách đo | Nhiệt độ cao nhất, đo ở vị trí nào, bằng dụng cụ gì, hay chỉ do cha mẹ sờ thấy nóng | Cảm nhận sốt của cha mẹ cần được xem là có giá trị. Trẻ dưới 3 tháng có nhiệt độ ≥ 38°C thuộc nhóm nguy cơ cao (NICE, 2019) |
+| Đáp ứng với thuốc hạ sốt | Nhiệt độ có giảm sau thuốc hạ sốt không | Không dùng để phân biệt bệnh nặng với bệnh nhẹ (NICE, 2019) |
+| Triệu chứng đi kèm | Phát ban, cổ cứng hoặc đau cổ, đau đầu, co giật, tiểu đau, đau tai, đau hoặc không dùng một chi (NICE, 2019; WHO, 2013) | Gợi ý ổ nhiễm |
+| Dấu hiệu Kawasaki từ khi sốt | Mắt đỏ, môi đỏ hoặc nứt, phù đỏ bàn tay bàn chân, phát ban, nổi hạch cổ | Các dấu hiệu có thể đã hết lúc khám nên cần hỏi lại từ khi bắt đầu sốt (NICE, 2019) |
+| Dịch tễ | Nơi sống, đi lại gần đây (vùng có sốt rét, nước ngoài), tiếp xúc người mắc bệnh nhiễm trùng | Gợi ý bệnh lưu hành theo vùng và bệnh nhập cảnh (NICE, 2019; WHO, 2013) |
+| Tiêm chủng | Đã tiêm đủ theo lịch chưa, mới tiêm vắc xin gần đây không | Tiêm chủng không đầy đủ liên quan với nhiễm khuẩn nặng (Pathak et al., 2020). Một số vắc xin có thể gây sốt ở trẻ dưới 3 tháng (NICE, 2019) |
+| Bệnh nền | Bệnh mạn tính, suy giảm miễn dịch | Tiền sử bệnh mạn tính liên quan với nhiễm khuẩn nặng (Pathak et al., 2020) |
+| Thuốc mới dùng | Thuốc dùng trong thời gian gần đây, nhất là khi trẻ sốt kèm ban | Phân biệt ban do thuốc (Muzumdar et al., 2019) |
+
+### Khám lâm sàng tìm ổ nhiễm
+
+<!-- LĐ-48, LĐ-49 -->
+Trẻ cần được cởi hết quần áo và khám toàn thân theo trình tự trước khi kết luận sốt không rõ ổ (WHO, 2013). Khi khám, cần tìm nguồn gây sốt và đối chiếu với các dấu hiệu gợi ý bệnh đặc hiệu (NICE, 2019).
+
+**Bảng 17.** Dấu hiệu cần tìm khi khám trẻ sốt và gợi ý chẩn đoán
+
+| Vùng khám | Dấu hiệu cần tìm | Gợi ý |
+|---|---|---|
+| Toàn thân | Li bì hoặc rối loạn ý thức, xanh tái, tím, hạch to | Bệnh nặng, nhiễm trùng toàn thân (WHO, 2013) |
+| Da | Ban không mất khi ấn, nhất là khi trẻ trông có vẻ bệnh, ban > 2 mm (ban xuất huyết), CRT ≥ 3 giây hoặc cổ cứng | Nhiễm não mô cầu (NICE, 2019) |
+| | Ban xuất huyết, chấm xuất huyết | Nhiễm não mô cầu, sốt xuất huyết Dengue (WHO, 2013) |
+| | Ban dát sẩn | Sởi, nhiễm virus khác (WHO, 2013) |
+| | Mụn mủ, vùng da đỏ, nóng, sưng, đau | Nhiễm tụ cầu (WHO, 2013) |
+| Thần kinh | Cổ cứng, thóp phồng, giảm ý thức, trạng thái động kinh | Viêm màng não do vi khuẩn. Các dấu hiệu kinh điển thường không có ở nhũ nhi (NICE, 2019) |
+| | Dấu thần kinh khu trú, co giật cục bộ, giảm ý thức | Viêm não do HSV (NICE, 2019) |
+| Mắt, miệng | Kết mạc đỏ hai bên không xuất tiết, môi đỏ nứt, lưỡi dâu, niêm mạc miệng họng đỏ | Bệnh Kawasaki (NICE, 2019) |
+| Tai | Chảy mủ tai, màng nhĩ đỏ và mất di động, sưng đau vùng xương chũm | Viêm tai giữa, viêm xương chũm (WHO, 2013) |
+| Hô hấp | Thở nhanh (> 60 lần/phút ở trẻ 0–5 tháng, > 50 lần/phút ở trẻ 6–12 tháng, > 40 lần/phút ở trẻ trên 12 tháng), ran nổ, phập phồng cánh mũi, rút lõm ngực, tím, SpO2 ≤ 95% khi thở khí trời | Viêm phổi (NICE, 2019) |
+| Bụng | Lách to, gan to | Lách to gợi ý sốt rét (WHO, 2013) |
+| Chi và khớp | Sưng chi hoặc khớp, không dùng một chi, không chịu lực lên chân | Viêm khớp nhiễm khuẩn, viêm xương tuỷ (NICE, 2019) |
+| | Phù đỏ bàn tay, bàn chân | Bệnh Kawasaki (NICE, 2019) |
+
+Việc không có dấu hiệu khu trú không loại trừ được nhiễm trùng tiểu. Nhiễm trùng tiểu cần được nghĩ đến ở mọi trẻ dưới 5 tuổi bị sốt (NICE, 2019).
+
 ### Sốt có dấu hiệu khu trú
 
 <!-- LĐ-55 -->
 Ở trẻ sốt có dấu hiệu khu trú, chẩn đoán được định hướng theo cơ quan có dấu hiệu bất thường (WHO, 2013):
 
-**Bảng 16.** Định hướng chẩn đoán ở trẻ sốt có dấu hiệu khu trú
+**Bảng 18.** Định hướng chẩn đoán ở trẻ sốt có dấu hiệu khu trú
 
 | Chẩn đoán | Dấu hiệu gợi ý |
 |---|---|
@@ -522,7 +542,7 @@ Sốt không rõ ổ (*fever without source*) được xác định khi sốt kh
 Chẩn đoán phân biệt sốt không rõ ổ gồm (WHO, 2013):
 
 - **Sốt rét** ở vùng lưu hành: phết máu hoặc test nhanh dương tính, thiếu máu, lách to.
-- **Nhiễm khuẩn huyết:** bệnh nặng không rõ nguyên nhân, ban xuất huyết, sốc, hạ thân nhiệt ở nhũ nhi nhỏ hoặc trẻ suy dinh dưỡng nặng.
+- **Nhiễm trùng huyết:** bệnh nặng không rõ nguyên nhân, ban xuất huyết, sốc, hạ thân nhiệt ở nhũ nhi nhỏ hoặc trẻ suy dinh dưỡng nặng.
 - **Thương hàn:** bệnh nặng không rõ nguyên nhân, đau bụng, sốc, lú lẫn.
 - **Nhiễm trùng tiểu:** đau bụng, đau hông lưng hoặc trên xương mu, khóc khi đi tiểu, tiểu nhiều lần hoặc tiểu không tự chủ ở trẻ đã kiểm soát được, bạch cầu hoặc vi khuẩn trong nước tiểu.
 - **Sốt liên quan nhiễm HIV:** có dấu hiệu nhiễm HIV.
@@ -534,7 +554,7 @@ Các nguyên nhân trên được WHO liệt kê cho bối cảnh có sốt rét
 <!-- LĐ-56 -->
 Ở trẻ sốt kèm phát ban, cần phân biệt ban xuất huyết với ban dát sẩn vì hướng xử trí khác nhau. Ban xuất huyết gợi ý nhiễm não mô cầu hoặc sốt xuất huyết Dengue, còn ban dát sẩn thường gợi ý sởi hoặc nhiễm virus khác (WHO, 2013). Sốt kèm phát ban có thể do một bệnh virus nhẹ, một bệnh đe doạ tính mạng như nhiễm não mô cầu hoặc sốt xuất huyết Dengue, hay một bệnh có hậu quả lâu dài như bệnh Kawasaki. Loại ban, thời điểm xuất hiện so với sốt và kiểu lan giúp định hướng. Chẩn đoán thường dựa vào lâm sàng (Soman, 2018).
 
-Các bệnh có ban cần nhập viện cấp cứu gồm nhiễm não mô cầu xâm lấn, nhiễm khuẩn huyết do vi khuẩn Gram âm khác, hội chứng sốc nhiễm độc do tụ cầu hoặc liên cầu, viêm nội tâm mạc và hội chứng quá mẫn do thuốc (Aebi, 2005).
+Các bệnh có ban cần nhập viện cấp cứu gồm nhiễm não mô cầu xâm lấn, nhiễm trùng huyết do vi khuẩn Gram âm khác, hội chứng sốc nhiễm độc do tụ cầu hoặc liên cầu, viêm nội tâm mạc và hội chứng quá mẫn do thuốc (Aebi, 2005).
 
 <!-- LĐ-57 -->
 Chẩn đoán phân biệt sốt kèm phát ban gồm (WHO, 2013):
@@ -543,7 +563,7 @@ Chẩn đoán phân biệt sốt kèm phát ban gồm (WHO, 2013):
 - **Nhiễm virus khác:** ảnh hưởng toàn thân nhẹ, ban thoáng qua không đặc hiệu.
 - **Sốt hồi quy:** ban xuất huyết, vàng da, gan lách to và đau, tiền sử sốt hồi quy, phết máu có *Borrelia*.
 - **Sốt phát ban do *Rickettsia*:** có dịch trong vùng, ban dát điển hình, đau cơ.
-- **Sốt xuất huyết Dengue:** chảy máu mũi, chân răng, nôn ra máu hoặc đi cầu phân đen, xuất huyết dưới da, gan lách to, sốc, đau bụng.
+- **Sốt xuất huyết Dengue:** chảy máu mũi, chân răng, nôn ra máu hoặc tiêu phân đen, xuất huyết dưới da, gan lách to, sốc, đau bụng.
 
 Ngoài nguyên nhân nhiễm trùng, ban dát sẩn kèm sốt còn có thể do phản ứng quá mẫn với thuốc và viêm mạch như bệnh Kawasaki (Muzumdar et al., 2019).
 
@@ -562,7 +582,7 @@ Ngoài nguyên nhân nhiễm trùng, ban dát sẩn kèm sốt còn có thể do
 <!-- LĐ-59, LĐ-62, LĐ-63, LĐ-64 -->
 Căn nguyên sốt kéo dài được chia thành 3 nhóm chính: nhiễm trùng, bệnh viêm và tự miễn, bệnh ác tính (Rienvichit et al., 2025; Rupasinghe et al., 2025). Nhiễm trùng là nhóm thường gặp nhất trong đa số nghiên cứu, nhưng tỷ lệ giữa các nhóm thay đổi theo quốc gia và tuyến bệnh viện. Vì vậy, cần biết các nguyên nhân thường gặp nhất tại địa phương (WHO, 2013).
 
-**Bảng 17.** Phân bố căn nguyên sốt kéo dài ở trẻ em theo quốc gia và bối cảnh
+**Bảng 19.** Phân bố căn nguyên sốt kéo dài ở trẻ em theo quốc gia và bối cảnh
 
 | Bối cảnh | Nhiễm trùng | Bệnh viêm và tự miễn | Ác tính | Nguồn |
 |---|---|---|---|---|
@@ -579,7 +599,7 @@ Căn nguyên sốt kéo dài được chia thành 3 nhóm chính: nhiễm trùng
 **Nhiễm trùng**
 
 - Các nguyên nhân nhiễm trùng gây sốt kéo dài thường gặp theo WHO (2013) là:
-    - Nhiễm khuẩn huyết.
+    - Nhiễm trùng huyết.
     - Nhiễm *Salmonella*. Nhiễm *Salmonella* không thương hàn gặp ở trẻ bị bệnh hồng cầu liềm, có thể gây viêm xương tuỷ hoặc viêm khớp ở nhũ nhi.
     - Lao kê.
     - Nhiễm HIV.
@@ -709,7 +729,7 @@ Khó chịu là tiêu chí chính để dùng thuốc hạ sốt nhưng chưa c�
 
 **Tác động**
 
-- **Điều trị nhắm vào nhiệt độ thay vì sự khó chịu:** mục tiêu đưa nhiệt độ về bình thường dẫn đến chọn thuốc không phù hợp như corticoid hoặc phối hợp hoặc luân phiên thuốc hạ sốt không cần thiết (Doria et al., 2019).
+- **Điều trị nhắm vào nhiệt độ thay vì sự khó chịu:** mục tiêu đưa nhiệt độ về bình thường dẫn đến chọn thuốc không phù hợp như corticoid, hoặc phối hợp hay luân phiên thuốc hạ sốt khi không cần thiết (Doria et al., 2019).
 - **Gây hại trực tiếp cho trẻ:** đo nhiệt độ quá nhiều làm trẻ căng thẳng (Doria et al., 2019). Cha mẹ có thể vô tình cho trẻ quá liều khi dùng nhiều thuốc hạ sốt hoặc nhiều chế phẩm của cùng một thuốc (Nabulsi et al., 2005).
 - **Nhân viên y tế góp phần duy trì nỗi sợ:** khi nhân viên y tế tạo lo lắng quá mức về nguy cơ của sốt, cha mẹ càng muốn điều trị sốt tích cực để đưa nhiệt độ về bình thường (Sullivan et al., 2011). Cách nhân viên y tế thăm khám và xử trí sốt thường làm cha mẹ lo thêm thay vì yên tâm (Trainor & Stamos, 2011).
 
@@ -744,7 +764,7 @@ Lau mát không được khuyến cáo để điều trị sốt (NICE, 2019). L
 <!-- LĐ-180 -->
 Paracetamol và ibuprofen phải được dùng theo cân nặng, có liều tối đa và giới hạn tuổi riêng:
 
-**Bảng 18.** Liều dùng paracetamol và ibuprofen để hạ sốt ở trẻ em
+**Bảng 20.** Liều dùng paracetamol và ibuprofen để hạ sốt ở trẻ em
 
 | Thuốc | Liều | Liều tối đa mỗi ngày | Giới hạn tuổi | Thời gian tác dụng |
 |---|---|---|---|---|
@@ -824,154 +844,10 @@ Cha mẹ cần đưa trẻ đi khám lại khi (R. Green et al., 2013; NICE, 201
 - Trẻ có dấu hiệu mất nước, phát ban, quấy khóc không dỗ được, bỏ ăn uống hoặc nước tiểu sẫm màu.
 - Trẻ xuất hiện ban không mất khi ấn.
 
-## Đọc thêm: Các hướng dẫn của AAP
-
-Phần này giới thiệu hai hướng dẫn của AAP để so sánh và tham khảo. Lộ trình 5 bước ở trên theo NICE, nên khi hai nguồn khác nhau, bài này theo NICE.
-
-### Xử trí nhũ nhi sốt trông khoẻ 8–60 ngày tuổi (AAP, 2021)
-
-Khác biệt chính giữa hai hướng dẫn là NICE dùng số lượng bạch cầu để quyết định chọc dò thắt lưng và kháng sinh ở trẻ 1–3 tháng trông khoẻ, còn AAP dùng dấu ấn viêm, ưu tiên PCT, và chia nhỏ hơn theo ngày tuổi (NICE, 2019; Pantell et al., 2021).
-
-#### Phạm vi áp dụng
-
-<!-- LĐ-94, LĐ-95 -->
-Hướng dẫn năm 2021 của AAP về đánh giá nhũ nhi sốt áp dụng cho nhũ nhi 8–60 ngày, sinh đủ tháng (37 đến dưới 42 tuần), trông khoẻ (*well-appearing*), có nhiệt độ hậu môn ≥ 38,0°C. Khi không chắc trẻ có trông khoẻ hay không, không áp dụng hướng dẫn này. Hướng dẫn cũng không áp dụng cho các trường hợp sau (Pantell et al., 2021):
-
-- Sinh non hoặc trẻ dưới 2 tuần có tiền sử chu sinh phức tạp (mẹ sốt, nhiễm trùng, dùng kháng sinh).
-- Nghi ngờ cao nhiễm HSV.
-- Có ổ nhiễm khuẩn khu trú hoặc viêm tiểu phế quản trên lâm sàng.
-- Suy giảm miễn dịch, phẫu thuật hoặc nhiễm trùng trong thời kỳ sơ sinh, dị tật bẩm sinh hoặc bất thường nhiễm sắc thể, trẻ phụ thuộc thiết bị y tế.
-- Tiêm chủng trong 48 giờ qua.
-
-Ngược lại, trẻ có triệu chứng hô hấp trên, tiêu chảy hoặc viêm tai giữa vẫn thuộc phạm vi áp dụng của hướng dẫn (Pantell et al., 2021). Hướng dẫn chia trẻ thành 3 nhóm tuổi 8–21 ngày, 22–28 ngày và 29–60 ngày với cách xử trí khác nhau như dưới đây (Leazer, 2023; Murtagh Kurowski et al., 2022).
-
-#### Cơ sở của việc phân nhóm theo tuổi
-
-<!-- LĐ-37 -->
-Phần lớn nhũ nhi sốt trông khoẻ không bị nhiễm khuẩn. Trong mạng lưới nghiên cứu cấp cứu nhi khoa PECARN (*Pediatric Emergency Care Applied Research Network*) tại Hoa Kỳ, nhiễm khuẩn huyết chỉ chiếm 3,1% ở trẻ ≤ 28 ngày và 1,1% ở trẻ 29–60 ngày, viêm màng não do vi khuẩn chiếm 1,3% và 0,2% (Powell et al., 2018). Trước đây, lo ngại về nhiễm liên cầu khuẩn nhóm B (*group B Streptococcus*, GBS) diễn tiến nhanh ở trẻ trông khoẻ khiến mọi nhũ nhi sốt dưới 60 ngày đều được làm đầy đủ xét nghiệm, nhập viện và dùng kháng sinh. Do nhiễm khuẩn xâm lấn bị bỏ sót ở trẻ nguy cơ thấp là hiếm, hướng dẫn hiện nay hướng tới "làm ít hơn một cách an toàn" (*safely do less*) (Pantell et al., 2021).
-
-<!-- LĐ-111 đến LĐ-120 -->
-Để làm được vậy, AAP 2021 đề xuất cách xử trí theo kết quả xét nghiệm của từng nhóm tuổi. Trẻ càng nhỏ tuổi thì càng cần làm nhiều xét nghiệm và điều trị tích cực hơn (Pantell et al., 2021).
-
-Quyết định ở nhóm 22–28 ngày và 29–60 ngày dựa nhiều vào dấu ấn viêm (*inflammatory markers*). Đây là các xét nghiệm máu phản ánh mức độ đáp ứng viêm của cơ thể, gồm PCT, ANC và CRP. AAP ưu tiên làm PCT kèm ANC, chỉ dùng CRP khi không có PCT. Dấu ấn viêm được xem là bất thường khi PCT > 0,5 ng/mL, ANC > 4000/mm³ (hoặc > 5200/mm³ khi không có PCT), CRP > 20 mg/L, hoặc nhiệt độ > 38,5°C khi không có PCT (Pantell et al., 2021).
-
-Trẻ có mọi kết quả bình thường được xử trí như nguy cơ thấp và có thể theo dõi tại nhà. Riêng nhóm 8–21 ngày luôn được xử trí như nguy cơ cao, bất kể kết quả xét nghiệm. Cách xử trí từng nhóm tuổi như sau (Pantell et al., 2021):
-
-#### Nhũ nhi 8–21 ngày
-
-- **Nước tiểu:** lấy nước tiểu bằng thông tiểu hoặc chọc hút trên xương mu để làm tổng phân tích và cấy.
-- **Cấy máu:** cấy máu cho mọi trẻ.
-- **Dấu ấn viêm:** có thể làm thêm, nhưng kết quả bình thường không đủ để loại trừ nhiễm khuẩn xâm lấn ở nhóm tuổi này.
-- **Chọc dò thắt lưng:** chọc dò cho mọi trẻ. Dịch não tuỷ được làm đếm tế bào, protein, glucose, nhuộm Gram và cấy vi khuẩn.
-- **Kháng sinh:** dùng kháng sinh đường tiêm cho mọi trẻ trong khi chờ kết quả cấy.
-- **Nơi theo dõi:** nhập viện và theo dõi tích cực tại nơi có điều dưỡng và nhân viên có kinh nghiệm chăm sóc sơ sinh.
-
-#### Nhũ nhi 22–28 ngày
-
-- **Nước tiểu:** làm tổng phân tích và cấy nước tiểu. Có thể lấy nước tiểu bằng túi hoặc nước tiểu hứng khi trẻ tự đi tiểu để làm tổng phân tích trước. Nếu tổng phân tích dương tính, thông tiểu hoặc chọc hút trên xương mu để lấy mẫu cấy.
-- **Cấy máu:** cấy máu cho mọi trẻ.
-- **Dấu ấn viêm:** nên làm cho mọi trẻ, vì kết quả quyết định có chọc dò thắt lưng hay không.
-- **Chọc dò thắt lưng:**
-    - Nên chọc dò khi có ít nhất một dấu ấn viêm bất thường.
-    - Khi mọi dấu ấn viêm đều bình thường, vẫn có thể cân nhắc chọc dò.
-    - Nếu không chọc dò, trẻ nên được nhập viện theo dõi.
-- **Kháng sinh:**
-    - Dùng kháng sinh đường tiêm khi tổng phân tích nước tiểu dương tính hoặc dịch não tuỷ gợi ý viêm màng não do vi khuẩn.
-    - Khi chỉ có dấu ấn viêm bất thường, có thể dùng kháng sinh đường tiêm.
-- **Nơi theo dõi:**
-    - Nhập viện khi tổng phân tích nước tiểu dương tính, dịch não tuỷ gợi ý viêm màng não, dấu ấn viêm bất thường hoặc không lấy được dịch não tuỷ.
-    - Khi nước tiểu, dấu ấn viêm và dịch não tuỷ đều bình thường, có thể theo dõi tại nhà nếu đủ điều kiện, nhưng vẫn cần dùng kháng sinh đường tiêm.
-
-#### Nhũ nhi 29–60 ngày
-
-- **Nước tiểu:** làm như nhóm 22–28 ngày. Bé trai đã cắt bao quy đầu có nguy cơ nhiễm trùng tiểu dưới 1% nên có thể không cần xét nghiệm nước tiểu.
-- **Cấy máu:** nên cấy máu cho mọi trẻ.
-- **Dấu ấn viêm:** nên làm cho mọi trẻ, vì kết quả quyết định có chọc dò thắt lưng, dùng kháng sinh và nhập viện hay không.
-- **Chọc dò thắt lưng:**
-    - Không cần chọc dò khi mọi dấu ấn viêm đều bình thường.
-    - Có thể chọc dò khi có dấu ấn viêm bất thường, kèm xét nghiệm enterovirus nếu dịch não tuỷ tăng tế bào hoặc đang mùa enterovirus.
-- **Kháng sinh:**
-    - Dùng kháng sinh đường tiêm khi dịch não tuỷ gợi ý viêm màng não do vi khuẩn.
-    - Có thể dùng kháng sinh đường tiêm khi có dấu ấn viêm bất thường.
-    - Khi chỉ có tổng phân tích nước tiểu dương tính và dấu ấn viêm bình thường, bắt đầu kháng sinh đường uống.
-    - Khi mọi kết quả đều bình thường, không cần kháng sinh trong khi chờ kết quả cấy.
-- **Nơi theo dõi:**
-    - Nhập viện khi dịch não tuỷ gợi ý viêm màng não do vi khuẩn.
-    - Có thể nhập viện khi dấu ấn viêm bất thường.
-    - Khi mọi kết quả đều bình thường, có thể theo dõi tại nhà nếu đủ điều kiện.
-
-#### Kháng sinh kinh nghiệm theo AAP
-
-<!-- LĐ-125, LĐ-127 -->
-Theo AAP, kháng sinh kinh nghiệm ở nhũ nhi nhỏ được chọn theo tuổi và ổ nhiễm nghi ngờ (Pantell et al., 2021; Perlman, 2024):
-
-**Bảng 19.** Kháng sinh kinh nghiệm ở nhũ nhi theo AAP 2021
-
-| Tình huống | Tuổi | Phác đồ | Nguồn |
-|---|---|---|---|
-| Nhiễm trùng tiểu hoặc chưa rõ ổ, không nghi viêm màng não | 8–21 ngày | Ampicillin 150 mg/kg/ngày chia mỗi 8 giờ, kèm ceftazidime 150 mg/kg/ngày chia mỗi 8 giờ hoặc gentamicin 4 mg/kg/liều mỗi 24 giờ | Pantell et al., 2021 |
-| | 22–60 ngày | Ceftriaxone 50 mg/kg/liều mỗi 24 giờ | Pantell et al., 2021 |
-| Nhiễm trùng tiểu, có thể điều trị đường uống | Trên 28 ngày | Cephalexin 50–100 mg/kg/ngày chia 4 lần hoặc cefixime 8 mg/kg/ngày uống 1 lần | Pantell et al., 2021 |
-| Viêm màng não do vi khuẩn | 8–28 ngày | Ampicillin 300 mg/kg/ngày chia mỗi 6 giờ, kèm ceftazidime 150 mg/kg/ngày chia mỗi 8 giờ | Pantell et al., 2021 |
-| | 29–60 ngày | Ceftriaxone 100 mg/kg/ngày (1 lần hoặc chia mỗi 12 giờ) hoặc ceftazidime 150 mg/kg/ngày chia mỗi 8 giờ, kèm vancomycin 60 mg/kg/ngày chia mỗi 8 giờ | Pantell et al., 2021 |
-
-Khi có ổ nhiễm khác như viêm phổi hoặc viêm mô tế bào, phác đồ được chọn theo ổ nhiễm. Kháng sinh đồ địa phương nên được dùng để hướng dẫn lựa chọn nếu có (Pantell et al., 2021).
-
-### Nhũ nhi 61–90 ngày
-
-<!-- LĐ-38 -->
-Hướng dẫn AAP 2021 không áp dụng cho nhũ nhi 61–90 ngày vì chưa đủ bằng chứng để phân tầng nguy cơ ở nhóm tuổi này, dù nhiễm khuẩn xâm lấn vẫn gặp ở 1–2% trẻ (Aronson et al., 2025).
-
-Nghiên cứu đầu tiên xây dựng tiêu chuẩn dự đoán riêng cho nhóm tuổi này dùng dữ liệu 4952 nhũ nhi 61–90 ngày tuổi bị sốt, đến khám tại 17 khoa cấp cứu của mạng lưới PECARN. Nhiễm khuẩn xâm lấn chiếm 2,0%, chủ yếu là nhiễm khuẩn huyết, còn viêm màng não chỉ chiếm 0,1%. Nghiên cứu đề xuất 2 tiêu chuẩn xác định trẻ nguy cơ thấp (Aronson et al., 2025):
-
-- **Tiêu chuẩn không cần PCT:** trẻ được xếp nguy cơ thấp khi tổng phân tích nước tiểu âm tính và nhiệt độ cao nhất ≤ 38,9°C. Tiêu chuẩn này xếp được 59% trẻ không bị nhiễm khuẩn xâm lấn vào nhóm nguy cơ thấp, nhưng 14% trẻ bị nhiễm khuẩn xâm lấn cũng bị xếp nhầm vào nhóm này (độ nhạy 86%, độ đặc hiệu 59%).
-- **Tiêu chuẩn có PCT:** trẻ được xếp nguy cơ thấp khi PCT ≤ 0,24 ng/mL và ANC ≤ 10 710/mm³. Không có trẻ nhiễm khuẩn xâm lấn nào bị xếp vào nhóm nguy cơ thấp, và 66% trẻ không bị nhiễm khuẩn xâm lấn được xếp nguy cơ thấp (độ nhạy 100%, độ đặc hiệu 66%). Tuy nhiên, tiêu chuẩn này chỉ được xây dựng trên 1207 trẻ có đủ PCT và ANC, trong đó chỉ 27 trẻ bị nhiễm khuẩn xâm lấn.
-
-Cả hai tiêu chuẩn mới chỉ được kiểm định nội bộ (*internal validation*), chưa được kiểm định trên một quần thể khác (*external validation*), nên chưa nên dùng thường quy (Aronson et al., 2025).
-
-### Đánh giá nhiễm trùng tiểu ở trẻ 2 tháng–2 tuổi (AAP, 2011)
-
-Hướng dẫn năm 2011 của AAP về nhiễm trùng tiểu áp dụng cho trẻ 2 tháng–2 tuổi. Khác với NICE, hướng dẫn này không yêu cầu xét nghiệm nước tiểu cho mọi trẻ sốt không rõ ổ: kết hợp nhiều yếu tố nguy cơ giúp xác định nhóm trẻ có xác suất nhiễm trùng tiểu đủ thấp để chỉ cần theo dõi. Việc ra quyết định dựa trên 4 câu hỏi sau (Subcommittee on Urinary Tract Infection et al., 2011).
-
-**Câu hỏi 1: Trẻ có cần dùng kháng sinh ngay không?**
-
-Nếu trẻ trông có vẻ bệnh hoặc có lý do khác cần dùng kháng sinh ngay, phải lấy nước tiểu bằng thông tiểu hoặc chọc hút trên xương mu để làm tổng phân tích và cấy **trước khi** dùng kháng sinh. Không dùng nước tiểu lấy bằng túi để cấy, vì mẫu này không đủ tin cậy để chẩn đoán nhiễm trùng tiểu.
-
-**Câu hỏi 2: Nếu chưa cần kháng sinh ngay, xác suất nhiễm trùng tiểu là bao nhiêu?**
-
-Xác suất nhiễm trùng tiểu tăng theo số yếu tố nguy cơ trẻ có:
-
-**Bảng 20.** Xác suất nhiễm trùng tiểu theo số yếu tố nguy cơ ở trẻ sốt 2 tháng–2 tuổi
-
-| | Bé gái | Bé trai |
-|---|---|---|
-| Yếu tố nguy cơ | Da trắng, dưới 12 tháng, nhiệt độ ≥ 39°C, sốt ≥ 2 ngày, không có ổ nhiễm khác | Không phải da đen, nhiệt độ ≥ 39°C, sốt > 24 giờ, không có ổ nhiễm khác |
-| Xác suất ≤ 1% | Có 0–1 yếu tố | Đã cắt bao quy đầu và có 0–2 yếu tố. Bé trai chưa cắt bao quy đầu luôn có xác suất > 1%, kể cả khi không có yếu tố nào khác |
-| Xác suất ≤ 2% | Có 0–2 yếu tố | Đã cắt bao quy đầu và có 0–3 yếu tố, hoặc chưa cắt bao quy đầu và không có yếu tố nào khác |
-
-<small>Nguồn: Subcommittee on Urinary Tract Infection et al. (2011).</small>
-
-Ví dụ, nếu một bé gái không phải da trắng, trên 12 tháng tuổi, mới sốt dưới 2 ngày với nhiệt độ dưới 39°C và không tìm thấy ổ nhiễm, xác suất nhiễm trùng tiểu của trẻ là dưới 1%. Có một ổ nhiễm rõ ràng khác làm giảm khả năng nhiễm trùng tiểu khoảng một nửa. Trẻ thuộc nhóm xác suất thấp có thể chỉ cần theo dõi lâm sàng, không cần xét nghiệm. Tuy nhiên, một số yếu tố như thời gian sốt thay đổi theo diễn tiến bệnh, nên trẻ cần được đánh giá lại và xét nghiệm nếu không còn thuộc nhóm xác suất thấp (Subcommittee on Urinary Tract Infection et al., 2011).
-
-**Câu hỏi 3: Nếu xác suất không thấp, lấy nước tiểu như thế nào?**
-
-Có hai cách lấy mẫu:
-
-- **Cách 1:** lấy nước tiểu bằng thông tiểu hoặc chọc hút trên xương mu để làm cả tổng phân tích và cấy.
-- **Cách 2:** lấy nước tiểu bằng cách thuận tiện nhất (kể cả bằng túi) để làm tổng phân tích trước. Nếu tổng phân tích gợi ý nhiễm trùng tiểu (esterase bạch cầu hoặc nitrit dương tính, hoặc soi thấy bạch cầu hay vi khuẩn), lấy lại nước tiểu bằng thông tiểu hoặc chọc hút trên xương mu để cấy. Nếu tổng phân tích nước tiểu mới (dưới 1 giờ sau khi tiểu) âm tính với cả esterase bạch cầu và nitrit, có thể theo dõi mà không dùng kháng sinh, nhưng cần lưu ý kết quả âm tính không loại trừ chắc chắn nhiễm trùng tiểu.
-
-Kết quả cấy dương tính từ mẫu nước tiểu lấy bằng túi không được dùng để chẩn đoán nhiễm trùng tiểu (Subcommittee on Urinary Tract Infection et al., 2011).
-
-**Câu hỏi 4: Chẩn đoán và xử trí như thế nào?**
-
-- **Chẩn đoán sơ bộ** khi bất kỳ xét nghiệm nào sau đây dương tính: esterase bạch cầu, nitrit, bạch cầu niệu hoặc nhuộm Gram. Cần cấy nước tiểu trước khi bắt đầu kháng sinh (ACEP, 2016).
-- **Chẩn đoán xác định** cần cả tổng phân tích gợi ý nhiễm trùng (bạch cầu niệu và/hoặc vi khuẩn niệu) và ≥ 50 000 khuẩn lạc/mL của một tác nhân gây bệnh trong mẫu lấy bằng thông tiểu hoặc chọc hút trên xương mu (Subcommittee on Urinary Tract Infection et al., 2011).
-- **Điều trị:** kháng sinh đường uống hay đường tiêm có hiệu quả như nhau, chọn đường dùng theo điều kiện thực tế và chọn thuốc theo kháng sinh đồ địa phương nếu có. Thời gian điều trị 7–14 ngày (Subcommittee on Urinary Tract Infection et al., 2011).
-- **Chẩn đoán hình ảnh:** siêu âm thận – bàng quang cho mọi trẻ nhiễm trùng tiểu có sốt. Không chụp bàng quang – niệu đạo ngược dòng (*voiding cystourethrography*, VCUG) thường quy sau đợt nhiễm trùng tiểu có sốt đầu tiên, chỉ chụp khi siêu âm phát hiện ứ nước, sẹo thận hoặc bất thường gợi ý trào ngược bàng quang – niệu quản nặng (Subcommittee on Urinary Tract Infection et al., 2011).
 
 ## Tài liệu tham khảo
 
-Aebi, C. (2005). [Exanthema as a main symptom in the febrile child]. *Therapeutische Umschau. Revue Therapeutique*, *62*(8), 549–555. https://doi.org/10.1024/0040-5930.62.8.549
+Aebi, C. (2005). Exanthem als Leitsymptom beim febrilen Kind [Exanthema as a main symptom in the febrile child]. *Therapeutische Umschau*, *62*(8), 549–555. https://doi.org/10.1024/0040-5930.62.8.549
 
 Alqudah, M., Stubbs, M. A., Al-Masaeed, M., & Fernandez, R. (2025). An evaluation of parents' and caregivers' preferences managing fever in children based on experiences in using ibuprofen and paracetamol: A systematic review. *Journal of Pediatric Nursing*, *80*, e272–e281. https://doi.org/10.1016/j.pedn.2024.12.018
 
@@ -983,9 +859,9 @@ Antoon, J. W., Peritz, D. C., Parsons, M. R., Skinner, A. C., & Lohr, J. A. (201
 
 Antoon, J. W., Potisek, N. M., & Lohr, J. A. (2015). Pediatric fever of unknown origin. *Pediatrics in Review*, *36*(9), 380–390. https://doi.org/10.1542/pir.36-9-380
 
-Aronson, P. L., Mahajan, P., Meeks, H. D., Nielsen, B., Olsen, C. S., Casper, T. C., Grundmeier, R. W., Kuppermann, N., & PECARN Registry Working Group. (2025). Prediction rule to identify febrile infants 61-90 Days at low risk for Invasive bacterial infections. *Pediatrics*, *156*(3), e2025071666. https://doi.org/10.1542/peds.2025-071666
+Aronson, P. L., Mahajan, P., Meeks, H. D., Nielsen, B., Olsen, C. S., Casper, T. C., Grundmeier, R. W., Kuppermann, N., & PECARN Registry Working Group. (2025). Prediction rule to identify febrile infants 61–90 days at low risk for invasive bacterial infections. *Pediatrics*, *156*(3), Article e2025071666. https://doi.org/10.1542/peds.2025-071666
 
-Berezin, E. N., & Iazzetti, M. A. (2006). Evaluation of the incidence of occult bacteremia among children with fever of unknown origin. *The Brazilian Journal of Infectious Diseases : an Official Publication of the Brazilian Society of Infectious Diseases*, *10*(6), 396–399. https://doi.org/10.1590/s1413-86702006000600007
+Berezin, E. N., & Iazzetti, M. A. (2006). Evaluation of the incidence of occult bacteremia among children with fever of unknown origin. *The Brazilian Journal of Infectious Diseases*, *10*(6), 396–399. https://doi.org/10.1590/s1413-86702006000600007
 
 Biondi, E. A., & Byington, C. L. (2015). Evaluation and management of febrile, well-appearing young infants. *Infectious Disease Clinics of North America*, *29*(3), 575–585. https://doi.org/10.1016/j.idc.2015.05.008
 
@@ -993,59 +869,53 @@ Bộ Y tế. (2023). *Hướng dẫn chẩn đoán, điều trị sốt xuất h
 
 Bộ Y tế. (2024). *Hướng dẫn chẩn đoán và điều trị bệnh tay chân miệng* (Ban hành kèm theo Quyết định số 292/QĐ-BYT ngày 06/02/2024).
 
-Bonadio, W., & Maida, G. (2014). Urinary tract infection in outpatient febrile infants younger than 30 days of age: a 10-year evaluation. *The Pediatric Infectious Disease Journal*, *33*(4), 342–344. https://doi.org/10.1097/inf.0000000000000110
+Bonadio, W., & Maida, G. (2014). Urinary tract infection in outpatient febrile infants younger than 30 days of age: A 10-year evaluation. *The Pediatric Infectious Disease Journal*, *33*(4), 342–344. https://doi.org/10.1097/inf.0000000000000110
 
-Bonsu, B. K., & Harper, M. B. (2007). Leukocyte counts in urine reflect the risk of concomitant sepsis in bacteriuric infants: a retrospective cohort study. *BMC Pediatrics*, *7*, 24. https://doi.org/10.1186/1471-2431-7-24
+Bonsu, B. K., & Harper, M. B. (2007). Leukocyte counts in urine reflect the risk of concomitant sepsis in bacteriuric infants: A retrospective cohort study. *BMC Pediatrics*, *7*, Article 24. https://doi.org/10.1186/1471-2431-7-24
 
 Brauner, M., Goldman, M., & Kozer, E. (2010). Extreme leucocytosis and the risk of serious bacterial infections in febrile children. *Archives of Disease in Childhood*, *95*(3), 209–212. https://doi.org/10.1136/adc.2009.170969
 
-Bressan, S., Berlese, P., Mion, T., Masiero, S., Cavallaro, A., & Da Dalt, L. (2012). Bacteremia in feverish children presenting to the emergency department: a retrospective study and literature review. *Acta Paediatrica (Oslo, Norway : 1992)*, *101*(3), 271–277. https://doi.org/10.1111/j.1651-2227.2011.02478.x
-
-Chadwick, S. L., Wilson, J. W., Levin, J. E., & Martin, J. M. (2011). Cerebrospinal fluid characteristics of infants who present to the emergency department with fever: establishing normal values by week of age. *The Pediatric Infectious Disease Journal*, *30*(4), e63-7. https://doi.org/10.1097/inf.0b013e31820ad2ba
-
-Chang, P. W., Wang, M. E., & Schroeder, A. R. (2020). Diagnosis and management of UTI in febrile infants age 0-2 months: Applicability of the AAP guideline. *Journal of Hospital Medicine*, *15*(2), e1–e5. https://doi.org/10.12788/jhm.3349
+Chang, P. W., Wang, M. E., & Schroeder, A. R. (2020). Diagnosis and management of UTI in febrile infants age 0–2 months: Applicability of the AAP guideline. *Journal of Hospital Medicine*, *15*(3), 176–180. https://doi.org/10.12788/jhm.3349
 
 Chiappini, E., Venturini, E., Remaschi, G., Principi, N., Longhi, R., Tovo, P.-A., Becherucci, P., Bonsignori, F., Esposito, S., Festini, F., Galli, L., Lucchesi, B., Mugelli, A., Marseglia, G. L., de Martino, M., & Italian Pediatric Society Panel for the Management of Fever in Children. (2017). 2016 update of the Italian Pediatric Society guidelines for management of fever in children. *The Journal of Pediatrics*, *180*, 177–183.e1. https://doi.org/10.1016/j.jpeds.2016.09.043
 
-Chien, Y.-L., Huang, F.-L., Huang, C.-M., & Chen, P.-Y. (2017). Clinical approach to fever of unknown origin in children. *Journal of Microbiology, Immunology, and Infection*, *50*(6), 893–898. https://doi.org/10.1016/j.jmii.2015.08.007
+Chien, Y.-L., Huang, F.-L., Huang, C.-M., & Chen, P.-Y. (2017). Clinical approach to fever of unknown origin in children. *Journal of Microbiology, Immunology and Infection*, *50*(6), 893–898. https://doi.org/10.1016/j.jmii.2015.08.007
 
 Cioffredi, L.-A., & Jhaveri, R. (2016). Evaluation and management of febrile children: A review. *JAMA Pediatrics*, *170*(8), 794–800. https://doi.org/10.1001/jamapediatrics.2016.0596
 
 Corsello, A., Alberti, I., Farhanghi, S., Bonetti, A., Garattini, S., Comotti, A., Marchisio, P., Chiappini, E., & Milani, G. P. (2025). Effectiveness and safety of interventions for fever-associated discomfort in children: A systematic review. *British Journal of Clinical Pharmacology*, *91*(12), 3323–3329. https://doi.org/10.1002/bcp.70203
 
-Crump, J. A., Morrissey, A. B., Nicholson, W. L., Massung, R. F., Stoddard, R. A., Galloway, R. L., Ooi, E. E., Maro, V. P., Saganda, W., Kinabo, G. D., Muiruri, C., & Bartlett, J. A. (2013). Etiology of severe non-malaria febrile illness in Northern Tanzania: a prospective cohort study. *PLoS Neglected Tropical Diseases*, *7*(7), e2324. https://doi.org/10.1371/journal.pntd.0002324
+Crump, J. A., Morrissey, A. B., Nicholson, W. L., Massung, R. F., Stoddard, R. A., Galloway, R. L., Ooi, E. E., Maro, V. P., Saganda, W., Kinabo, G. D., Muiruri, C., & Bartlett, J. A. (2013). Etiology of severe non-malaria febrile illness in Northern Tanzania: A prospective cohort study. *PLoS Neglected Tropical Diseases*, *7*(7), Article e2324. https://doi.org/10.1371/journal.pntd.0002324
 
 Dang, R., Schroeder, A. R., Weng, Y., Wang, M. E., & Patel, A. I. (2023). A cross-sectional study characterizing pediatric temperature percentiles in children at well-child visits. *Academic Pediatrics*, *23*(2), 287–295. https://doi.org/10.1016/j.acap.2022.07.015
 
-Davis, T. (2013). NICE guideline: feverish illness in children--assessment and initial management in children younger than 5 years. *Archives of Disease in Childhood. Education and Practice Edition*, *98*(6), 232–235. https://doi.org/10.1136/archdischild-2013-304792
+Davis, T. (2013). NICE guideline: Feverish illness in children—Assessment and initial management in children younger than 5 years. *Archives of Disease in Childhood. Education and Practice Edition*, *98*(6), 232–235. https://doi.org/10.1136/archdischild-2013-304792
 
-De, S., Williams, G. J., Hayen, A., Macaskill, P., McCaskill, M., Isaacs, D., & Craig, J. C. (2013). Accuracy of the "traffic light" clinical decision rule for serious bacterial infections in young children with fever: A retrospective cohort study. *BMJ*, *346*, f866. https://doi.org/10.1136/bmj.f866
+Dieckmann, R. A., Brownstein, D., & Gausche-Hill, M. (2010). The Pediatric Assessment Triangle: A novel approach for the rapid evaluation of children. *Pediatric Emergency Care*, *26*(4), 312–315. https://doi.org/10.1097/pec.0b013e3181d6db37
 
-Dieckmann, R. A., Brownstein, D., & Gausche-Hill, M. (2010). The Pediatric Assessment Triangle: a novel approach for the rapid evaluation of children. *Pediatric Emergency Care*, *26*(4), 312–315. https://doi.org/10.1097/pec.0b013e3181d6db37
-
-Dizi Işık, A., Akkoc, G., Yilmaz, S., Aslan Tuncay, S., Parlak, B., Canizci Erdemli, P., Aytac, D. B., Abaci Capar, M. C., Turkan, D., Uğur, T. B., Karagözlü, S., Koker, O., Akalin, F., & Ocal Demir, S. (2025). Pediatric fever of unknown origin: Diagnostic spectrum revealed by a multidisciplinary retrospective study. *European Journal of Pediatrics*, *184*(11), 701. https://doi.org/10.1007/s00431-025-06543-5
+Dizi Işık, A., Akkoc, G., Yilmaz, S., Aslan Tuncay, S., Parlak, B., Canizci Erdemli, P., Aytac, D. B., Abaci Capar, M. C., Turkan, D., Uğur, T. B., Karagözlü, S., Koker, O., Akalin, F., & Ocal Demir, S. (2025). Pediatric fever of unknown origin: Diagnostic spectrum revealed by a multidisciplinary retrospective study. *European Journal of Pediatrics*, *184*(11), Article 701. https://doi.org/10.1007/s00431-025-06543-5
 
 Dodd, S. R., Lancaster, G. A., Craig, J. V., Smyth, R. L., & Williamson, P. R. (2006). In a systematic review, infrared ear thermometry for fever diagnosis in children finds poor sensitivity. *Journal of Clinical Epidemiology*, *59*(4), 354–357. https://doi.org/10.1016/j.jclinepi.2005.10.004
 
-Dolibog, P., Pietrzyk, B., Kierszniok, K., & Pawlicki, K. (2022). Comparative analysis of human body temperatures measured with noncontact and contact thermometers. *Healthcare*, *10*(2), 331. https://doi.org/10.3390/healthcare10020331
+Dolibog, P., Pietrzyk, B., Kierszniok, K., & Pawlicki, K. (2022). Comparative analysis of human body temperatures measured with noncontact and contact thermometers. *Healthcare*, *10*(2), Article 331. https://doi.org/10.3390/healthcare10020331
 
-Doria, M., Careddu, D., Ceschin, F., Libranti, M., Pierattelli, M., Perelli, V., Laterza, C., Chieti, A., & Chiappini, E. (2019). Understanding discomfort in order to appropriately treat fever. *International Journal of Environmental Research and Public Health*, *16*(22), E4487. https://doi.org/10.3390/ijerph16224487
+Doria, M., Careddu, D., Ceschin, F., Libranti, M., Pierattelli, M., Perelli, V., Laterza, C., Chieti, A., & Chiappini, E. (2019). Understanding discomfort in order to appropriately treat fever. *International Journal of Environmental Research and Public Health*, *16*(22), Article 4487. https://doi.org/10.3390/ijerph16224487
 
 Dorney, K., & Bachur, R. G. (2017). Febrile infant update. *Current Opinion in Pediatrics*, *29*(3), 280–285. https://doi.org/10.1097/mop.0000000000000492
 
 El-Radhi, A. S., & Barry, W. (2006). Thermometry in paediatric practice. *Archives of Disease in Childhood*, *91*(4), 351–356. https://doi.org/10.1136/adc.2005.088831
 
-Falzon, A., Grech, V., Caruana, B., Magro, A., & Attard-Montalto, S. (2003). How reliable is axillary temperature measurement? *Acta Paediatrica (Oslo, Norway : 1992)*, *92*(3), 309–313. https://doi.org/10.1080/08035250310009220
+Falzon, A., Grech, V., Caruana, B., Magro, A., & Attard-Montalto, S. (2003). How reliable is axillary temperature measurement? *Acta Paediatrica*, *92*(3), 309–313. https://doi.org/10.1080/08035250310009220
 
-Fernández Lopez, A., Luaces Cubells, C., García García, J. J., Fernández Pou, J., & Spanish Society of Pediatric Emergencies. (2003). Procalcitonin in pediatric emergency departments for the early diagnosis of invasive bacterial infections in febrile infants: results of a multicenter study and utility of a rapid qualitative test for this marker. *The Pediatric Infectious Disease Journal*, *22*(10), 895–903. https://doi.org/10.1097/01.inf.0000091360.11784.21
+Fernández Lopez, A., Luaces Cubells, C., García García, J. J., Fernández Pou, J., & Spanish Society of Pediatric Emergencies. (2003). Procalcitonin in pediatric emergency departments for the early diagnosis of invasive bacterial infections in febrile infants: Results of a multicenter study and utility of a rapid qualitative test for this marker. *The Pediatric Infectious Disease Journal*, *22*(10), 895–903. https://doi.org/10.1097/01.inf.0000091360.11784.21
 
 Forrest, A. J., Juliano, M. L., Conley, S. P., Cronyn, P. D., McGlynn, A., & Auten, J. D. (2017). Temporal artery and axillary thermometry comparison with rectal thermometry in children presenting to the ED. *The American Journal of Emergency Medicine*, *35*(12), 1855–1858. https://doi.org/10.1016/j.ajem.2017.06.017
 
-Green, C., Krafft, H., Guyatt, G., & Martin, D. (2021). Symptomatic fever management in children: A systematic review of national and international guidelines. *PLOS ONE*, *16*(6), e0245815. https://doi.org/10.1371/journal.pone.0245815
+Green, C., Krafft, H., Guyatt, G., & Martin, D. (2021). Symptomatic fever management in children: A systematic review of national and international guidelines. *PLOS ONE*, *16*(6), Article e0245815. https://doi.org/10.1371/journal.pone.0245815
 
-Green, R., Jeena, P., Kotze, S., Lewis, H., Webb, D., & Wells, M. (2013). Management of acute fever in children: guideline for community healthcare providers and pharmacists. *South African Medical Journal*, *103*(12), 948–954. https://doi.org/10.7196/samj.7207
+Green, R., Jeena, P., Kotze, S., Lewis, H., Webb, D., & Wells, M. (2013). Management of acute fever in children: Guideline for community healthcare providers and pharmacists. *South African Medical Journal*, *103*(12), 948–954. https://doi.org/10.7196/samj.7207
 
-Hay, A. D., Peters, T. J., Wilson, A., & Fahey, T. (2004). The use of infrared thermometry for the detection of fever. *The British Journal of General Practice : the Journal of the Royal College of General Practitioners*, *54*(503), 448–450.
+Hay, A. D., Peters, T. J., Wilson, A., & Fahey, T. (2004). The use of infrared thermometry for the detection of fever. *The British Journal of General Practice*, *54*(503), 448–450.
 
 Hsiao, A. L., Chen, L., & Baker, M. D. (2006). Incidence and predictors of serious bacterial infections among 57- to 180-day-old infants. *Pediatrics*, *117*(5), 1695–1701. https://doi.org/10.1542/peds.2005-1673
 
@@ -1055,29 +925,27 @@ Ishimine, P. (2006). Fever without source in children 0 to 36 months of age. *Pe
 
 Kanabar, D., Dale, S., & Rawat, M. (2007). A review of ibuprofen and acetaminophen use in febrile children and the occurrence of asthma-related symptoms. *Clinical Therapeutics*, *29*(12), 2716–2723. https://doi.org/10.1016/j.clinthera.2007.12.021
 
-Kasai, K., Mori, M., Hara, R., Miyamae, T., Imagawa, T., & Yokota, S. (2011). National survey of childhood febrile illness cases with fever of unknown origin in Japan. *Pediatrics International : Official Journal of the Japan Pediatric Society*, *53*(4), 421–425. https://doi.org/10.1111/j.1442-200x.2010.03296.x
+Kasai, K., Mori, M., Hara, R., Miyamae, T., Imagawa, T., & Yokota, S. (2011). National survey of childhood febrile illness cases with fever of unknown origin in Japan. *Pediatrics International*, *53*(4), 421–425. https://doi.org/10.1111/j.1442-200x.2010.03296.x
 
-Kelly, A., Sales, K., Fenton-Jones, M., & Tulloh, R. (2020). Fifteen-minute consultation: Kawasaki disease: how to distinguish from other febrile illnesses: tricks and tips. *Archives of Disease in Childhood. Education and Practice Edition*, *105*(3), 152–156. https://doi.org/10.1136/archdischild-2019-316834
+Kelly, A., Sales, K., Fenton-Jones, M., & Tulloh, R. (2020). Fifteen-minute consultation: Kawasaki disease: How to distinguish from other febrile illnesses: Tricks and tips. *Archives of Disease in Childhood. Education and Practice Edition*, *105*(3), 152–156. https://doi.org/10.1136/archdischild-2019-316834
 
-Kramer, L. C., Richards, P. A., Thompson, A. M., Harper, D. P., & Fairchok, M. P. (2008). Alternating antipyretics: antipyretic efficacy of acetaminophen versus acetaminophen alternated with ibuprofen in children. *Clinical Pediatrics*, *47*(9), 907–911. https://doi.org/10.1177/0009922808319967
+Kramer, L. C., Richards, P. A., Thompson, A. M., Harper, D. P., & Fairchok, M. P. (2008). Alternating antipyretics: Antipyretic efficacy of acetaminophen versus acetaminophen alternated with ibuprofen in children. *Clinical Pediatrics*, *47*(9), 907–911. https://doi.org/10.1177/0009922808319967
 
 Landge, A. A., & Singhal, T. (2018). Etiology of fever of unknown origin in children from Mumbai, India. *Indian Pediatrics*, *55*(1), 71–72. https://doi.org/10.1007/s13312-018-1234-3
 
 Leazer, R. C. (2023). Evaluation and management of young febrile infants: An overview of the new AAP guideline. *Pediatrics in Review*, *44*(3), 127–138. https://doi.org/10.1542/pir.2022-005624
 
-Lesko, S. M., & Mitchell, A. A. (1999). The safety of acetaminophen and ibuprofen among children younger than two years old. *Pediatrics*, *104*(4), e39. https://doi.org/10.1542/peds.104.4.e39
+Lesko, S. M., & Mitchell, A. A. (1999). The safety of acetaminophen and ibuprofen among children younger than two years old. *Pediatrics*, *104*(4), Article e39. https://doi.org/10.1542/peds.104.4.e39
 
 Li, Y.-W., Zhou, L.-S., & Li, X. (2017). Accuracy of tactile assessment of fever in children by caregivers: A systematic review and meta-analysis. *Indian Pediatrics*, *54*(3), 215–221. https://doi.org/10.1007/s13312-017-1034-1
 
-Lubrano, R., Paoli, S., Bonci, M., Di Ruzza, L., Cecchetti, C., Falsaperla, R., Pavone, P., Matin, N., Vitaliti, G., & Gentile, I. (2016). Acetaminophen administration in pediatric age: an observational prospective cross-sectional study. *Italian Journal of Pediatrics*, *42*, 20. https://doi.org/10.1186/s13052-016-0219-x
+Lubrano, R., Paoli, S., Bonci, M., Di Ruzza, L., Cecchetti, C., Falsaperla, R., Pavone, P., Matin, N., Vitaliti, G., & Gentile, I. (2016). Acetaminophen administration in pediatric age: An observational prospective cross-sectional study. *Italian Journal of Pediatrics*, *42*, Article 20. https://doi.org/10.1186/s13052-016-0219-x
 
-Meremikwu, M., & Oyo-Ita, A. (2003). Physical methods for treating fever in children. *Cochrane Database of Systematic Reviews*, (2), CD004264. https://doi.org/10.1002/14651858.cd004264
+Meremikwu, M., & Oyo-Ita, A. (2003). Physical methods for treating fever in children. *Cochrane Database of Systematic Reviews*, *2003*(2), Article CD004264. https://doi.org/10.1002/14651858.CD004264
 
-Milani, G. P., Alberti, I., Bonetti, A., Garattini, S., Corsello, A., Marchisio, P., & Chiappini, E. (2024). Definition and assessment of fever-related discomfort in pediatric literature: a systematic review. *European Journal of Pediatrics*, *183*(11), 4969–4979. https://doi.org/10.1007/s00431-024-05753-7
+Milani, G. P., Alberti, I., Bonetti, A., Garattini, S., Corsello, A., Marchisio, P., & Chiappini, E. (2024). Definition and assessment of fever-related discomfort in pediatric literature: A systematic review. *European Journal of Pediatrics*, *183*(11), 4969–4979. https://doi.org/10.1007/s00431-024-05753-7
 
-Mintegi, S., Gomez, B., Carro, A., Diaz, H., & Benito, J. (2018). Invasive bacterial infections in young afebrile infants with a history of fever. *Archives of Disease in Childhood*, *103*(7), 665–669. https://doi.org/10.1136/archdischild-2017-313578
-
-Mogensen, C. B., Wittenhoff, L., Fruerhøj, G., & Hansen, S. (2018). Forehead or ear temperature measurement cannot replace rectal measurements, except for screening purposes. *BMC Pediatrics*, *18*(1), 15. https://doi.org/10.1186/s12887-018-0994-1
+Mogensen, C. B., Wittenhoff, L., Fruerhøj, G., & Hansen, S. (2018). Forehead or ear temperature measurement cannot replace rectal measurements, except for screening purposes. *BMC Pediatrics*, *18*(1), Article 15. https://doi.org/10.1186/s12887-018-0994-1
 
 Molyneaux, N. D., Liang, T. Z., Chao, J. H., & Sinert, R. H. (2022). Rochester criteria and Yale Observation Scale score to evaluate febrile neonates with invasive bacterial infection. *The Journal of Emergency Medicine*, *63*(2), 159–168. https://doi.org/10.1016/j.jemermed.2021.10.003
 
@@ -1087,71 +955,65 @@ Murtagh Kurowski, E., Bhatt, S., & Reeves, S. (2022). Clinical guideline synopsi
 
 Muzumdar, S., Rothe, M. J., & Grant-Kels, J. M. (2019). The rash with maculopapules and fever in children. *Clinics in Dermatology*, *37*(2), 119–128. https://doi.org/10.1016/j.clindermatol.2018.12.005
 
-Nabulsi, M., Tamim, H., Sabra, R., Mahfoud, Z., Malaeb, S., Fakih, H., & Mikati, M. (2005). Equal antipyretic effectiveness of oral and rectal acetaminophen: a randomized controlled trial [ISRCTN11886401]. *BMC Pediatrics*, *5*, 35. https://doi.org/10.1186/1471-2431-5-35
+Nabulsi, M., Tamim, H., Sabra, R., Mahfoud, Z., Malaeb, S., Fakih, H., & Mikati, M. (2005). Equal antipyretic effectiveness of oral and rectal acetaminophen: A randomized controlled trial [ISRCTN11886401]. *BMC Pediatrics*, *5*, Article 35. https://doi.org/10.1186/1471-2431-5-35
 
 Narayan, K., Cooper, S., Morphet, J., & Innes, K. (2017). Effectiveness of paracetamol versus ibuprofen administration in febrile children: A systematic literature review. *Journal of Paediatrics and Child Health*, *53*(8), 800–807. https://doi.org/10.1111/jpc.13507
 
 Naseh, A., & Taslimi-Taleghani, N. (2020). Risk factors associated with serious bacterial infections among newborns with high body temperature. *Journal of Preventive Medicine and Hygiene*, *61*(4), E556–E562. https://doi.org/10.15167/2421-4248/jpmh2020.61.4.1461
 
-National Institute for Health and Care Excellence. (2019). *Fever in under 5s: Assessment and initial management* (NICE Guideline NG143; updated 2021). https://www.nice.org.uk/guidance/ng143
+National Institute for Health and Care Excellence. (2019). *Fever in under 5s: Assessment and initial management* (NICE Guideline No. NG143; updated 2021). https://www.nice.org.uk/guidance/ng143
 
-National Institute for Health and Care Excellence. (2025). *Suspected sepsis in under 16s: Recognition, diagnosis and early management* (NICE Guideline NG254). https://www.nice.org.uk/guidance/ng254
+National Institute for Health and Care Excellence. (2025). *Suspected sepsis in under 16s: Recognition, diagnosis and early management* (NICE Guideline No. NG254). https://www.nice.org.uk/guidance/ng254
 
 Naudin, J., Blondé, R., Alberti, C., Angoulvant, F., De Lauzanne, A., Armoogum, P., Pull, L., Lorrot, M., Imbert, P., Dauger, S., Mercier, J.-C., & Faye, A. (2012). Aetiology and epidemiology of fever in children presenting to the emergency department of a French paediatric tertiary care centre after international travel. *Archives of Disease in Childhood*, *97*(2), 107–111. https://doi.org/10.1136/archdischild-2011-300175
 
-Newman, T. B., Bernzweig, J. A., Takayama, J. I., Finch, S. A., Wasserman, R. C., & Pantell, R. H. (2002). Urine testing and urinary tract infections in febrile infants seen in office settings: the Pediatric Research in Office Settings' Febrile Infant Study. *Archives of Pediatrics & Adolescent Medicine*, *156*(1), 44–54. https://doi.org/10.1001/archpedi.156.1.44
+Newman, T. B., Bernzweig, J. A., Takayama, J. I., Finch, S. A., Wasserman, R. C., & Pantell, R. H. (2002). Urine testing and urinary tract infections in febrile infants seen in office settings: The Pediatric Research in Office Settings' Febrile Infant Study. *Archives of Pediatrics & Adolescent Medicine*, *156*(1), 44–54. https://doi.org/10.1001/archpedi.156.1.44
 
 Ng, D. K. K., Lam, J. C. Y., & Chow, K. W. (2002). Childhood fever revisited. *Hong Kong Medical Journal*, *8*(1), 39–43.
 
-Nigrovic, L. E., Mahajan, P. V., Blumberg, S. M., Browne, L. R., Linakis, J. G., Ruddy, R. M., Bennett, J. E., Rogers, A. J., Tzimenatos, L., Powell, E. C., Alpern, E. R., Casper, T. C., Ramilo, O., & Kuppermann, N. (2017). The Yale Observation Scale score and the risk of serious bacterial infections in febrile infants. *Pediatrics*, *140*(1), e20170695. https://doi.org/10.1542/peds.2017-0695
+Nigrovic, L. E., Mahajan, P. V., Blumberg, S. M., Browne, L. R., Linakis, J. G., Ruddy, R. M., Bennett, J. E., Rogers, A. J., Tzimenatos, L., Powell, E. C., Alpern, E. R., Casper, T. C., Ramilo, O., & Kuppermann, N. (2017). The Yale Observation Scale score and the risk of serious bacterial infections in febrile infants. *Pediatrics*, *140*(1), Article e20170695. https://doi.org/10.1542/peds.2017-0695
 
-Nijman, R. G., Moll, H. A., Smit, F. J., Gervaix, A., Weerkamp, F., Vergouwe, Y., de Rijke, Y. B., & Oostenbrink, R. (2014). C-reactive protein, procalcitonin and the lab-score for detecting serious bacterial infections in febrile children at the emergency department: a prospective observational study. *The Pediatric Infectious Disease Journal*, *33*(11), e273-9. https://doi.org/10.1097/inf.0000000000000466
+Nijman, R. G., Moll, H. A., Smit, F. J., Gervaix, A., Weerkamp, F., Vergouwe, Y., de Rijke, Y. B., & Oostenbrink, R. (2014). C-reactive protein, procalcitonin and the lab-score for detecting serious bacterial infections in febrile children at the emergency department: A prospective observational study. *The Pediatric Infectious Disease Journal*, *33*(11), e273–e279. https://doi.org/10.1097/inf.0000000000000466
 
 Nijman, R. G., Vergouwe, Y., Moll, H. A., Smit, F. J., Weerkamp, F., Steyerberg, E. W., van der Lei, J., de Rijke, Y. B., & Oostenbrink, R. (2018). Validation of the Feverkidstool and procalcitonin for detecting serious bacterial infections in febrile children. *Pediatric Research*, *83*(2), 466–476. https://doi.org/10.1038/pr.2017.216
 
-Nimah, M. M., Bshesh, K., Callahan, J. D., & Jacobs, B. R. (2006). Infrared tympanic thermometry in comparison with other temperature measurement techniques in febrile children. *Pediatric Critical Care Medicine : a Journal of the Society of Critical Care Medicine and the World Federation of Pediatric Intensive and Critical Care Societies*, *7*(1), 48–55. https://doi.org/10.1097/01.pcc.0000185476.35550.b2
+Nimah, M. M., Bshesh, K., Callahan, J. D., & Jacobs, B. R. (2006). Infrared tympanic thermometry in comparison with other temperature measurement techniques in febrile children. *Pediatric Critical Care Medicine*, *7*(1), 48–55. https://doi.org/10.1097/01.pcc.0000185476.35550.b2
 
 Oguz, F., Yildiz, I., Varkal, M. A., Hizli, Z., Toprak, S., Kaymakci, K., Saygili, S. K., Kilic, A., & Unuvar, E. (2018). Axillary and tympanic temperature measurement in children and normal values for ages. *Pediatric Emergency Care*, *34*(3), 169–173. https://doi.org/10.1097/pec.0000000000000693
 
-Oostenbrink, R., Thompson, M., Lakhanpaul, M., Steyerberg, E. W., Coad, N., & Moll, H. A. (2013). Children with fever and cough at emergency care: diagnostic accuracy of a clinical model to identify children at low risk of pneumonia. *European Journal of Emergency Medicine : Official Journal of the European Society for Emergency Medicine*, *20*(4), 273–280. https://doi.org/10.1097/mej.0b013e32835771fd
+Oostenbrink, R., Thompson, M., Lakhanpaul, M., Steyerberg, E. W., Coad, N., & Moll, H. A. (2013). Children with fever and cough at emergency care: Diagnostic accuracy of a clinical model to identify children at low risk of pneumonia. *European Journal of Emergency Medicine*, *20*(4), 273–280. https://doi.org/10.1097/mej.0b013e32835771fd
 
-Pantell, R. H., Roberts, K. B., Adams, W. G., Dreyer, B. P., Kuppermann, N., O'Leary, S. T., Okechukwu, K., Woods, C. R., & Subcommittee on Febrile Infants. (2021). Evaluation and management of well-appearing febrile infants 8 to 60 days old. *Pediatrics*, *148*(2), e2021052228. https://doi.org/10.1542/peds.2021-052228
+Pantell, R. H., Roberts, K. B., Adams, W. G., Dreyer, B. P., Kuppermann, N., O'Leary, S. T., Okechukwu, K., Woods, C. R., Jr., & Subcommittee on Febrile Infants. (2021). Evaluation and management of well-appearing febrile infants 8 to 60 days old. *Pediatrics*, *148*(2), Article e2021052228. https://doi.org/10.1542/peds.2021-052228
 
 Pantell, R. H., Roberts, K. B., Greenhow, T. L., & Pantell, M. S. (2018). Advances in the diagnosis and management of febrile infants: Challenging tradition. *Advances in Pediatrics*, *65*(1), 173–208. https://doi.org/10.1016/j.yapd.2018.04.012
 
-Pasic, S., Minic, A., Djuric, P., Micic, D., Kuzmanovic, M., Sarjanovic, L., & Markovic, M. (2006). Fever of unknown origin in 185 paediatric patients: a single-centre experience. *Acta Paediatrica (Oslo, Norway : 1992)*, *95*(4), 463–466. https://doi.org/10.1080/08035250500437549
+Pasic, S., Minic, A., Djuric, P., Micic, D., Kuzmanovic, M., Sarjanovic, L., & Markovic, M. (2006). Fever of unknown origin in 185 paediatric patients: A single-centre experience. *Acta Paediatrica*, *95*(4), 463–466. https://doi.org/10.1080/08035250500437549
 
-Pathak, A., Upadhayay, R., Mathur, A., Rathi, S., & Lundborg, C. S. (2020). Incidence, clinical profile, and risk factors for serious bacterial infections in children hospitalized with fever in Ujjain, India. *BMC Infectious Diseases*, *20*(1), 162. https://doi.org/10.1186/s12879-020-4890-6
+Pathak, A., Upadhayay, R., Mathur, A., Rathi, S., & Lundborg, C. S. (2020). Incidence, clinical profile, and risk factors for serious bacterial infections in children hospitalized with fever in Ujjain, India. *BMC Infectious Diseases*, *20*(1), Article 162. https://doi.org/10.1186/s12879-020-4890-6
 
-Penning, C., van der Linden, J. H., Tibboel, D., & Evenhuis, H. M. (2011). Is the temporal artery thermometer a reliable instrument for detecting fever in children? *Journal of Clinical Nursing*, *20*(11-12), 1632–1639. https://doi.org/10.1111/j.1365-2702.2010.03568.x
+Penning, C., van der Linden, J. H., Tibboel, D., & Evenhuis, H. M. (2011). Is the temporal artery thermometer a reliable instrument for detecting fever in children? *Journal of Clinical Nursing*, *20*(11–12), 1632–1639. https://doi.org/10.1111/j.1365-2702.2010.03568.x
 
 Perlman, J. (2024). The febrile infant: Updates in evaluation and management. *Pediatric Annals*, *53*(9), e314–e319. https://doi.org/10.3928/19382359-20240703-04
 
-Perrott, D. A., Piira, T., Goodenough, B., & Champion, G. D. (2004). Efficacy and safety of acetaminophen vs ibuprofen for treating children's pain or fever: a meta-analysis. *Archives of Pediatrics & Adolescent Medicine*, *158*(6), 521–526. https://doi.org/10.1001/archpedi.158.6.521
+Perrott, D. A., Piira, T., Goodenough, B., & Champion, G. D. (2004). Efficacy and safety of acetaminophen vs ibuprofen for treating children's pain or fever: A meta-analysis. *Archives of Pediatrics & Adolescent Medicine*, *158*(6), 521–526. https://doi.org/10.1001/archpedi.158.6.521
 
-Phuong, H. L., de Vries, P. J., Nga, T. T. T., Giao, P. T., Hung, L. Q., Binh, T. Q., Nam, N. V., Nagelkerke, N., & Kager, P. A. (2006). Dengue as a cause of acute undifferentiated fever in Vietnam. *BMC Infectious Diseases*, *6*, 123. https://doi.org/10.1186/1471-2334-6-123
+Phuong, H. L., de Vries, P. J., Nga, T. T. T., Giao, P. T., Hung, L. Q., Binh, T. Q., Nam, N. V., Nagelkerke, N., & Kager, P. A. (2006). Dengue as a cause of acute undifferentiated fever in Vietnam. *BMC Infectious Diseases*, *6*, Article 123. https://doi.org/10.1186/1471-2334-6-123
 
 Powell, E. C., Mahajan, P. V., Roosevelt, G., Hoyle, J. D., Jr., Gattu, R., Cruz, A. T., Rogers, A. J., Atabaki, S. M., Jaffe, D. M., Casper, T. C., Ramilo, O., Kuppermann, N., & Febrile Infant Working Group of the Pediatric Emergency Care Applied Research Network (PECARN). (2018). Epidemiology of bacteremia in febrile infants aged 60 days and younger. *Annals of Emergency Medicine*, *71*(2), 211–216. https://doi.org/10.1016/j.annemergmed.2017.07.488
 
-Rack, A., Notheis, G., & Klein, C. (2012). [Fever in infants: harmless or dangerous? How to find out]. *MMW Fortschritte der Medizin*, *154*(4), 55–58. https://doi.org/10.1007/s15006-012-0249-2
+Rack, A., Notheis, G., & Klein, C. (2012). Fieber beim Kleinkind: Harmlos oder Ernstfall? So klären Sie das ab [Fever in infants: Harmless or dangerous? How to find out]. *MMW Fortschritte der Medizin*, *154*(4), 55–58. https://doi.org/10.1007/s15006-012-0249-2
 
 Ranganathan, S. S., Sathiadas, M. G., Sumanasena, S., Fernandopulle, M., Lamabadusuriya, S. P., & Fernandopulle, B. M. R. (2006). Fulminant hepatic failure and paracetamol overuse with therapeutic intent in febrile children. *Indian Journal of Pediatrics*, *73*(10), 871–875. https://doi.org/10.1007/bf02859276
 
-Reddy, M., & Bansal, A. (2017). Febrile Child. *Indian Journal of Pediatrics*, *84*(10), 782–786. https://doi.org/10.1007/s12098-017-2425-y
+Reddy, M., & Bansal, A. (2017). Febrile child. *Indian Journal of Pediatrics*, *84*(10), 782–786. https://doi.org/10.1007/s12098-017-2425-y
 
-Reinert, P. (2003). [Prolonged fever of unknown origin: the point of view of the infectious disease specialist]. *Archives de Pediatrie : Organe Officiel de la Societe Francaise de Pediatrie*, *10 Suppl 1*, 187s-188s. https://doi.org/10.1016/s0929-693x(03)90433-7
-
-Reynolds, M., Bonham, L., Gueck, M., Hammond, K., Lowery, J., Redel, C., Rodriguez, C., Smith, S., Stanton, A., Sukosd, S., & Craft, M. (2014). Are temporal artery temperatures accurate enough to replace rectal temperature measurement in pediatric ED patients? *Journal of Emergency Nursing*, *40*(1), 46–50. https://doi.org/10.1016/j.jen.2012.07.007
-
-Ribitzky-Eisner, H., Minuhin, Y., Greenberg, D., Greenberg, N., Chodick, G., Craiu, M., & Leibovitz, E. (2016). Epidemiologic and microbiologic characteristics of occult bacteremia among febrile children in southern Israel, before and after initiation of the routine antipneumococcal immunization (2005-2012). *Pediatrics and Neonatology*, *57*(5), 378–384. https://doi.org/10.1016/j.pedneo.2015.10.004
+Reinert, P. (2003). Fièvres prolongées inexpliquées : le point de vue de l'infectiologue [Prolonged fever of unknown origin: The point of view of the infectious disease specialist]. *Archives de Pédiatrie*, *10*(Suppl. 1), 187s–188s. https://doi.org/10.1016/s0929-693x(03)90433-7
 
 Richardson, M., & Lakhanpaul, M. (2008). Feverish illness in children under 5 years. *Archives of Disease in Childhood. Education and Practice Edition*, *93*(1), 26–29. https://doi.org/10.1136/adc.2007.127225
 
-Rienvichit, P., Lerkvaleekul, B., Apiwattanakul, N., Pakakasama, S., Rattanasiri, S., & Vilaiyuk, S. (2025). Prediction model for etiology of fever of unknown origin in children. *European Journal of Pediatrics*, *184*(7), 429. https://doi.org/10.1007/s00431-025-06277-4
+Rienvichit, P., Lerkvaleekul, B., Apiwattanakul, N., Pakakasama, S., Rattanasiri, S., & Vilaiyuk, S. (2025). Prediction model for etiology of fever of unknown origin in children. *European Journal of Pediatrics*, *184*(7), Article 429. https://doi.org/10.1007/s00431-025-06277-4
 
-Robinson, P., & De, S. K. (2018). How to use… Procalcitonin. *Archives of Disease in Childhood. Education and Practice Edition*, *103*(5), 257–262. https://doi.org/10.1136/archdischild-2017-313699
-
-Romaine, S. T., Potter, J., Khanijau, A., McGalliard, R. J., Wright, J. L., Sefton, G., Leigh, S., Edwardson, K., Johnston, P., Kerr, A., Schlapbach, L. J., Pallmann, P., & Carrol, E. D. (2020). Accuracy of a modified qSOFA score for predicting critical care admission in febrile children. *Pediatrics*, *146*(4), e20200782. https://doi.org/10.1542/peds.2020-0782
+Robinson, P., & De, S. K. (2018). How to use… procalcitonin. *Archives of Disease in Childhood. Education and Practice Edition*, *103*(5), 257–262. https://doi.org/10.1136/archdischild-2017-313699
 
 Rupasinghe, H., Nourse, C., Robson, J., & Berkhout, A. (2025). Prolonged fever in children: An inpatient diagnostic framework for infections in Australia. *Journal of Paediatrics and Child Health*, *61*(4), 532–539. https://doi.org/10.1111/jpc.70027
 
@@ -1167,30 +1029,30 @@ Shah, S. S., Shofer, F. S., Seidel, J. S., & Baren, J. M. (2005). Significance o
 
 Siberry, G. K., Diener-West, M., Schappell, E., & Karron, R. A. (2002). Comparison of temple temperatures with rectal temperatures in children under two years of age. *Clinical Pediatrics*, *41*(6), 405–414. https://doi.org/10.1177/000992280204100605
 
-Soman, L. (2018). Fever with Rashes. *Indian Journal of Pediatrics*, *85*(7), 528–534. https://doi.org/10.1007/s12098-017-2459-1
+Soman, L. (2018). Fever with rashes. *Indian Journal of Pediatrics*, *85*(7), 528–534. https://doi.org/10.1007/s12098-017-2459-1
 
 Straus, M., Morrison, J. M., Khalaf, R., Fierstein, J., Miller, A., Young, D., & Melendez, E. (2025). Triage temperature and timeliness of sepsis interventions in a pediatric emergency department. *The Western Journal of Emergency Medicine*, *26*(6), 1719–1728. https://doi.org/10.5811/westjem.47379
 
-Subcommittee on Urinary Tract Infection, Steering Committee on Quality Improvement and Management, & Roberts, K. B. (2011). Urinary tract infection: clinical practice guideline for the diagnosis and management of the initial UTI in febrile infants and children 2 to 24 months. *Pediatrics*, *128*(3), 595–610. https://doi.org/10.1542/peds.2011-1330
+Subcommittee on Urinary Tract Infection, Steering Committee on Quality Improvement and Management, & Roberts, K. B. (2011). Urinary tract infection: Clinical practice guideline for the diagnosis and management of the initial UTI in febrile infants and children 2 to 24 months. *Pediatrics*, *128*(3), 595–610. https://doi.org/10.1542/peds.2011-1330
 
 Sullivan, J. E., Farrar, H. C., Section on Clinical Pharmacology and Therapeutics, & Committee on Drugs. (2011). Fever and antipyretic use in children. *Pediatrics*, *127*(3), 580–587. https://doi.org/10.1542/peds.2010-3852
 
 Teller, J., Bernasconi, R., Simonetti, G. D., & Lava, S. A. G. (2019). Performance of axillary and rectal temperature measurement in private pediatric practice. *European Journal of Pediatrics*, *178*(10), 1501–1505. https://doi.org/10.1007/s00431-019-03438-0
 
-Teng, C. L., Ng, C. J., Nik-Sherina, H., Zailinawati, A. H., & Tong, S. F. (2008). The accuracy of mother's touch to detect fever in children: a systematic review. *Journal of Tropical Pediatrics*, *54*(1), 70–73. https://doi.org/10.1093/tropej/fmm077
+Teng, C. L., Ng, C. J., Nik-Sherina, H., Zailinawati, A. H., & Tong, S. F. (2008). The accuracy of mother's touch to detect fever in children: A systematic review. *Journal of Tropical Pediatrics*, *54*(1), 70–73. https://doi.org/10.1093/tropej/fmm077
 
 Tham, D., Davis, C., & Hopper, S. M. (2022). Infrared thermometers and infants: The device is hot the baby maybe not. *Journal of Paediatrics and Child Health*, *58*(4), 624–629. https://doi.org/10.1111/jpc.15787
 
 Trainor, J. L., & Stamos, J. K. (2011). Fever without a localizing source. *Pediatric Annals*, *40*(1), 21–25. https://doi.org/10.3928/00904481-20101214-06
 
-Trautner, B. W., Caviness, A. C., Gerlacher, G. R., Demmler, G., & Macias, C. G. (2006). Prospective evaluation of the risk of serious bacterial infection in children who present to the emergency department with hyperpyrexia (temperature of 106 degrees F or higher). *Pediatrics*, *118*(1), 34–40. https://doi.org/10.1542/peds.2005-2823
-
 Uslu, S., Ozdemir, H., Bulbul, A., Comert, S., Bolat, F., Can, E., & Nuhoglu, A. (2011). A comparison of different methods of temperature measurements in sick newborns. *Journal of Tropical Pediatrics*, *57*(6), 418–423. https://doi.org/10.1093/tropej/fmq120
 
 Vardiabasis, N. V., & Schlechter, J. A. (2017). Definitive diagnosis of children presenting to a pediatric emergency department with fever and extremity pain. *The Journal of Emergency Medicine*, *53*(3), 306–312. https://doi.org/10.1016/j.jemermed.2017.05.030
 
+Weiss, S. L., Peters, M. J., Oczkowski, S. J. W., Belley-Cote, E., Buysse, C., Choong, K. L. M., Deep, A., Inwald, D. P., Flori, H. R., Kneyber, M. C. J., Menon, K., Murthy, S., Nunnally, M. E., Parker, M. M., Schlapbach, L. J., Oliveira, C. F., Sorce, L. R., Agus, M., Argent, A. C., . . . Kissoon, N. (2026). Surviving Sepsis Campaign international guidelines for the management of sepsis and septic shock in children 2026. *Pediatric Critical Care Medicine*, *27*(4), 379–434. https://doi.org/10.1097/PCC.0000000000003927
+
 Wijedoru, L. P. M., Kumar, V., Chanpheaktra, N., Chheng, K., Smits, H. L., Pastoor, R., Nga, T. V. T., Baker, S., Wuthiekanun, V., Peacock, S. J., Putchhat, H., & Parry, C. M. (2012). Typhoid fever among hospitalized febrile children in Siem Reap, Cambodia. *Journal of Tropical Pediatrics*, *58*(1), 68–70. https://doi.org/10.1093/tropej/fmr032
 
-World Health Organization. (2013). *Pocket book of hospital care for children: Guidelines for the management of common childhood illnesses* (2nd ed.). World Health Organization.
+World Health Organization. (2013). *Pocket book of hospital care for children: Guidelines for the management of common childhood illnesses* (2nd ed.).
 
 Yilmaz, H. L., Yildizdas, R. D., Alparslan, N., Ozcan, K., Yaman, A., & Kibar, F. (2008). Screening tools for bacteraemia in a selected population of febrile children. *Annals of the Academy of Medicine, Singapore*, *37*(3), 192–199. https://doi.org/10.47102//annals-acadmedsg.v37n3p192
