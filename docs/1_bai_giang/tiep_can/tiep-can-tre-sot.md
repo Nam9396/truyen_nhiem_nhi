@@ -1,5 +1,10 @@
 # Tiếp cận trẻ sốt
 
+<div class="article-meta" markdown>
+<span class="article-meta__author">**ThS. BS. Nguyễn Thành Nam**</span>
+<span class="article-meta__affil">Bộ môn Nhi, Trường Đại học Khoa học Sức khỏe, ĐHQG-HCM</span>
+</div>
+
 <!-- ## Tóm tắt
 
 Sốt thường được định nghĩa là nhiệt độ hậu môn ≥ 38,0°C và là một đáp ứng sinh lý có lợi, không gây tổn thương não (American College of Emergency Physicians Clinical Policies Subcommittee [ACEP], 2016; Pantell et al., 2021; Sullivan et al., 2011). Bài này tiếp cận trẻ sốt theo 5 bước, lấy hướng dẫn của NICE làm trục chính. **Bước 1** tìm dấu hiệu cần cấp cứu, gồm sốc và nhiễm trùng huyết, để xử trí ngay. **Bước 2** đánh giá trẻ có vẻ bệnh hay không từ cái nhìn ban đầu. **Bước 3** kết hợp bệnh sử, khám và sinh hiệu để phân độ nguy cơ xanh, vàng, đỏ. Độ cao của sốt, thời gian sốt hoặc đáp ứng với thuốc hạ sốt, nếu xét đơn thuần, không đủ để phân biệt bệnh nặng (National Institute for Health and Care Excellence [NICE], 2019). **Bước 4** làm xét nghiệm và xử trí ban đầu theo phân độ. Mọi trẻ sốt dưới 3 tháng đều cần xét nghiệm, dù trông khoẻ. Nhiễm trùng tiểu là nhiễm khuẩn nặng thường gặp nhất ở trẻ nhỏ sốt, nên trẻ sốt không rõ ổ cần được xét nghiệm nước tiểu, kể cả khi thuộc nhóm xanh (ACEP, 2016; NICE, 2019). **Bước 5** tìm nguyên nhân theo hội chứng lâm sàng (World Health Organization [WHO], 2013). Tại Việt Nam, sốt xuất huyết Dengue và tay chân miệng có những dấu hiệu nặng riêng không nằm trong bảng của NICE và cần được chủ động tìm (Bộ Y tế [BYT], 2023, 2024). Thuốc hạ sốt chỉ nhằm giúp trẻ dễ chịu, phải dùng đúng liều theo cân nặng và không phòng được co giật do sốt (Chiappini et al., 2017; NICE, 2019; Sullivan et al., 2011). -->
